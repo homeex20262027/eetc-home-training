@@ -1,0 +1,4059 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>早期訓練中心（EETC）｜3–8月家居訓練計劃暨8月大遊戲日平台</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Varela Round, Noto Sans TC & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Varela+Round&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Varela Round"', '"Noto Sans TC"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FFFDF7',
+              100: '#FFF7E8',
+              200: '#F8E6CA',
+            },
+            candy: {
+              pink: '#FF85A1',
+              pinksoft: '#FFE5EC',
+              mint: '#4ECDC4',
+              mintsoft: '#E3FAF7',
+              lemon: '#FFD166',
+              lemonsoft: '#FFF8DC',
+              sky: '#6EC6FF',
+              skysoft: '#E6F5FF',
+              peach: '#FF9E6D',
+              peachsoft: '#FFF0E6',
+              lavender: '#B8A9FF',
+              lavendersoft: '#F2EFFF',
+            },
+            sage: {
+              50: '#EBF9F5',
+              100: '#D1F2E8',
+              200: '#A3E4D2',
+              500: '#35A788',
+              600: '#278A6F',
+              700: '#1D6B56',
+            },
+            lagoon: {
+              50: '#ECF8FF',
+              100: '#D2EEFF',
+              200: '#A5DEFF',
+              500: '#3B9AE1',
+              600: '#277BC0',
+            },
+            warmorange: {
+              50: '#FFF4EC',
+              100: '#FFE3D1',
+              200: '#FFC5A1',
+              400: '#FF985A',
+              500: '#F27835',
+              600: '#D15B1C',
+            },
+            cocoa: {
+              600: '#6E5D4F',
+              700: '#55463B',
+              800: '#3E3229',
+              900: '#2A211B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 馬卡龍奶油點陣背景與圓潤卡片手感 */
+    body {
+      background-color: #FFFDF7;
+      background-image:
+        radial-gradient(#FFE5EC 1.6px, transparent 1.6px),
+        radial-gradient(#E3FAF7 1.6px, #FFFDF7 1.6px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      color: #3E3229;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    .cute-card {
+      border-radius: 1.75rem;
+      box-shadow: 0 10px 26px -10px rgba(110, 93, 79, 0.14), 0 2px 6px -1px rgba(255, 133, 161, 0.12);
+    }
+
+    .cute-btn {
+      transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease, background-color 0.16s ease;
+    }
+
+    .cute-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+    }
+
+    .cute-btn:active:not(:disabled) {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    .float-slow {
+      animation: floatSlow 3.6s ease-in-out infinite;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(2.5deg); }
+    }
+
+    .fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes stampBounce {
+      0% { transform: scale(1.65) rotate(-14deg); opacity: 0; }
+      70% { transform: scale(0.93) rotate(4deg); opacity: 1; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    .stamp-pop {
+      animation: stampBounce 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans selection:bg-candy-pinksoft selection:text-cocoa-900">
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION BANNER                                             -->
+  <!-- ===================================================================== -->
+  <div id="toast-container" class="fixed top-20 right-4 left-4 sm:left-auto z-[70] flex flex-col gap-2 pointer-events-none max-w-sm sm:w-full"></div>
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION HEADER                                                 -->
+  <!-- ===================================================================== -->
+  <header id="top-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-cream-200 shadow-2xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between py-3 gap-3">
+        <!-- Brand Identity -->
+        <div class="flex items-center justify-between gap-2">
+          <button type="button" data-goto-tab="overview" class="flex items-center gap-3 text-left cursor-pointer group">
+            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-candy-pink via-warmorange-400 to-candy-lemon text-white flex items-center justify-center shadow-sm shrink-0 float-slow">
+              <i class="fa-solid fa-heart text-xl"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-base sm:text-lg font-bold text-cocoa-900 tracking-tight">早期訓練中心（EETC）</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-candy-pinksoft text-cocoa-900 border border-candy-pink/40">🎈 3–8月 K2 計劃</span>
+              </div>
+              <p class="text-xs text-cocoa-600">家居訓練計劃暨 8 月大遊戲日金幣冒險樂園</p>
+            </div>
+          </button>
+
+          <!-- Quick Coin & Stamp Counters on Mobile -->
+          <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+            <button type="button" data-goto-tab="carnival" class="px-2.5 py-1.5 rounded-xl bg-candy-lemonsoft border border-candy-lemon text-cocoa-900 text-xs font-bold flex items-center gap-1">
+              <span>🪙</span>
+              <span class="coin-balance-display">0</span>
+            </button>
+            <button type="button" data-goto-tab="checkin" class="px-2.5 py-1.5 rounded-xl bg-candy-pinksoft border border-candy-pink/40 text-cocoa-900 text-xs font-bold flex items-center gap-1">
+              <span>🌸</span>
+              <span id="header-stamp-count-mobile">0</span>/21
+            </button>
+          </div>
+        </div>
+
+        <!-- 5 Main Navigation Tabs -->
+        <nav id="main-nav" aria-label="主要功能分頁" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 lg:pb-0">
+          <button type="button" data-tab="overview" class="nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>計劃總覽</span>
+          </button>
+          <button type="button" data-tab="training" class="nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-shapes"></i>
+            <span>K2 訓練與遊戲</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-white/80 text-cocoa-900 font-bold">15項</span>
+          </button>
+          <button type="button" data-tab="minigames" class="nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>K2 互動小遊戲</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-candy-mintsoft text-cocoa-900 font-bold">4款</span>
+          </button>
+          <button type="button" data-tab="checkin" class="nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-stamp"></i>
+            <span>21天打卡與教具站</span>
+            <span id="nav-stamp-badge" class="text-[11px] px-1.5 py-0.5 rounded-full bg-warmorange-500 text-white font-bold">0</span>
+          </button>
+          <button type="button" data-tab="carnival" class="nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5">
+            <span>🎡</span>
+            <span>8月大遊戲日</span>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-candy-lemonsoft border border-candy-lemon text-cocoa-900 font-bold">
+              🪙 <span class="coin-balance-display">0</span>
+            </span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT AREA (5 COMPLETE TAB SECTIONS)                           -->
+  <!-- ===================================================================== -->
+  <main id="app-main" class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- =================================================================== -->
+    <!-- TAB 1: 計劃總覽 (overview)                                          -->
+    <!-- =================================================================== -->
+    <section id="tab-overview" data-tab-panel="overview" class="tab-panel block fade-in space-y-8">
+      <!-- Hero Banner -->
+      <div class="relative overflow-hidden cute-card bg-gradient-to-br from-candy-pinksoft via-cream-100 to-candy-mintsoft border-2 border-candy-pink/35 p-6 sm:p-10">
+        <div class="max-w-3xl relative z-10">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-cocoa-900 border border-candy-pink/40 text-xs sm:text-sm font-bold mb-4 shadow-2xs">
+            <span>🌈</span>
+            <span>早期訓練中心（EETC）3月至8月 K2 家居訓練計劃</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-bold text-cocoa-900 leading-tight mb-3">
+            3月至8月家居訓練計劃｜集金幣玩轉「8月大遊戲日」🎡
+          </h1>
+          <p class="text-base sm:text-xl font-bold text-sage-700 mb-4">
+            「每日 5 分鐘生活小遊戲，儲起閃亮金幣，8 月去冒險樂園大玩特玩！」
+          </p>
+          <p class="text-sm sm:text-base text-cocoa-700 leading-relaxed mb-6">
+            由 <strong>3 月至 8 月</strong>，我們陪伴 K2（4–5 歲）小朋友與家長把訓練自然融入食飯、沖涼、摺衫與散步等日常片段。每次完成打卡即可賺取<strong>可愛金幣（每次 +10 金幣）</strong>，留待 <strong>8 月大遊戲日</strong>在冒險樂園式攤位盡情兌換遊玩！
+          </p>
+
+          <!-- Quick Navigation Buttons -->
+          <div class="flex flex-wrap gap-3">
+            <button type="button" data-goto-tab="training" class="cute-btn px-5 py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-sm shadow-sm flex items-center gap-2">
+              <i class="fa-solid fa-shapes"></i>
+              <span>前往 K2 訓練與遊戲</span>
+            </button>
+            <button type="button" data-goto-tab="minigames" class="cute-btn px-5 py-3 rounded-2xl bg-lagoon-600 hover:bg-lagoon-700 text-white font-bold text-sm shadow-sm flex items-center gap-2">
+              <i class="fa-solid fa-gamepad"></i>
+              <span>玩 4 款 K2 互動小遊戲</span>
+            </button>
+            <button type="button" data-goto-tab="checkin" class="cute-btn px-5 py-3 rounded-2xl bg-candy-pink hover:bg-warmorange-500 text-white font-bold text-sm shadow-sm flex items-center gap-2">
+              <span>🪙</span>
+              <span>21天打卡賺金幣</span>
+            </button>
+            <button type="button" data-goto-tab="carnival" class="cute-btn px-5 py-3 rounded-2xl bg-warmorange-500 hover:bg-warmorange-600 text-white font-bold text-sm shadow-sm flex items-center gap-2">
+              <span>🎡</span>
+              <span>8月大遊戲日兌換</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Decorative Floating Cards -->
+        <div class="hidden lg:flex flex-col items-end gap-3 absolute right-8 top-8 pointer-events-none select-none float-slow">
+          <div class="px-4 py-2.5 rounded-2xl bg-white/95 border-2 border-candy-lemon text-cocoa-900 font-bold text-sm shadow-sm">
+            🪙 每次打卡 +10 金幣
+          </div>
+          <div class="px-4 py-2.5 rounded-2xl bg-white/95 border-2 border-candy-mint text-cocoa-900 font-bold text-sm shadow-sm">
+            🎪 8月大遊戲日・6大攤位
+          </div>
+          <div class="px-4 py-2.5 rounded-2xl bg-white/95 border-2 border-candy-pink/60 text-cocoa-900 font-bold text-sm shadow-sm">
+            🌱 低 / 中 / 高三級難度支援
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Core Pillars -->
+      <div>
+        <div class="mb-4">
+          <h2 class="text-xl font-bold text-cocoa-900 flex items-center gap-2.5">
+            <span class="w-2.5 h-6 rounded-full bg-candy-pink inline-block"></span>
+            三大核心推動支柱
+          </h2>
+          <p class="text-sm text-cocoa-600 mt-1">針對家長「無時間、怕做錯、無動力」三大阻力，建立可持續的家庭訓練習慣</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="cute-card bg-white p-6 border border-cream-200">
+            <div class="w-12 h-12 rounded-2xl bg-candy-mintsoft text-sage-700 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-house-chimney-heart"></i>
+            </div>
+            <div class="text-xs font-bold text-sage-700 uppercase tracking-wider mb-1">支柱一・無痛融入</div>
+            <h3 class="text-lg font-bold text-cocoa-900 mb-2">生活化自然練習</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed">
+              不需額外抽時間坐定定做功課，把寫字、認知、社交、語言及大肌肉目標放進<strong>食飯、沖涼、摺衫、出街等車及睡前</strong>等日常片段。
+            </p>
+          </div>
+
+          <div class="cute-card bg-white p-6 border border-cream-200">
+            <div class="w-12 h-12 rounded-2xl bg-candy-skysoft text-lagoon-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <div class="text-xs font-bold text-lagoon-600 uppercase tracking-wider mb-1">支柱二・工具視覺化與微量化</div>
+            <h3 class="text-lg font-bold text-cocoa-900 mb-2">1 分鐘圖解＋三級難度</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed">
+              以清晰步驟圖解、引導金句及<strong>低／中／高難度</strong>彈性支架取代長篇指引，方便配合不同孩子的 IEP 目標與當日狀態微調。
+            </p>
+          </div>
+
+          <div class="cute-card bg-white p-6 border border-cream-200">
+            <div class="w-12 h-12 rounded-2xl bg-candy-lemonsoft text-warmorange-600 flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <div class="text-xs font-bold text-warmorange-600 uppercase tracking-wider mb-1">支柱三・賦權與正向肯定</div>
+            <h3 class="text-lg font-bold text-cocoa-900 mb-2">打卡賺金幣＋8月嘉年華</h3>
+            <p class="text-sm text-cocoa-700 leading-relaxed">
+              老師與家長成為「神隊友」，小朋友每次完成打卡賺取 <strong>+10 金幣</strong>，於 <strong>8 月大遊戲日</strong>到冒險樂園式攤位開心兌換遊玩！
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- March - August Timeline & KPIs -->
+      <div class="cute-card bg-white p-6 sm:p-8 border border-cream-200 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl font-bold text-cocoa-900 flex items-center gap-2.5">
+              <span class="w-2.5 h-6 rounded-full bg-lagoon-500 inline-block"></span>
+              3月至8月階段性時間線與 KPI 目標
+            </h2>
+            <p class="text-sm text-cocoa-600 mt-1">由 3 月派發百寶袋起步，經 4–7 月打卡儲金幣與分享，至 8 月大遊戲日總結</p>
+          </div>
+          <button type="button" data-goto-tab="carnival" class="cute-btn self-start sm:self-auto px-4 py-2 rounded-2xl bg-candy-lemonsoft hover:bg-candy-lemon text-cocoa-900 text-xs font-bold border border-candy-lemon">
+            🎡 查看 8 月大遊戲日攤位 →
+          </button>
+        </div>
+
+        <div id="overview-timeline-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Parent Common Difficulties & Coping Tips -->
+      <div class="cute-card bg-cream-100/90 p-6 sm:p-8 border border-cream-200 space-y-4">
+        <div>
+          <h2 class="text-xl font-bold text-cocoa-900 flex items-center gap-2.5">
+            <span class="w-2.5 h-6 rounded-full bg-warmorange-500 inline-block"></span>
+            家長常見困難與應對錦囊
+          </h2>
+          <p class="text-sm text-cocoa-600 mt-1">點擊展開不同家庭情況的實用建議，陪您輕鬆跨過訓練難關</p>
+        </div>
+
+        <div id="coping-accordion" class="space-y-3">
+          <div class="rounded-2xl bg-white border border-cream-200 overflow-hidden shadow-2xs">
+            <button type="button" onclick="toggleCopingItem(0)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-cream-50 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-candy-skysoft text-lagoon-600 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-briefcase"></i>
+                </span>
+                <div>
+                  <span class="text-xs font-bold text-lagoon-600 block">困難一・時間管理</span>
+                  <span class="font-bold text-cocoa-900 text-sm sm:text-base">雙職家長放工好攰，平日時間極度有限點算？</span>
+                </div>
+              </div>
+              <i id="coping-icon-0" class="fa-solid fa-chevron-down text-cocoa-600 transition-transform duration-200 rotate-180"></i>
+            </button>
+            <div id="coping-body-0" class="px-5 pb-4 pt-2 text-sm text-cocoa-700 border-t border-cream-100 bg-candy-skysoft/25 space-y-2">
+              <p><strong>💡 對策：</strong>鎖定每日 3–5 分鐘「必做生活縫隙」（如沖涼、刷牙、睡前），平日可轉發微卡給祖父母或外傭姐姐協助；週末再一起玩較互動的遊戲，同樣可打卡賺金幣！</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-cream-200 overflow-hidden shadow-2xs">
+            <button type="button" onclick="toggleCopingItem(1)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-cream-50 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-candy-peachsoft text-warmorange-600 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-child-reaching"></i>
+                </span>
+                <div>
+                  <span class="text-xs font-bold text-warmorange-600 block">困難二・親子張力</span>
+                  <span class="font-bold text-cocoa-900 text-sm sm:text-base">孩子在家不合作（「只聽老師話，唔聽父母話」）？</span>
+                </div>
+              </div>
+              <i id="coping-icon-1" class="fa-solid fa-chevron-down text-cocoa-600 transition-transform duration-200"></i>
+            </button>
+            <div id="coping-body-1" class="hidden px-5 pb-4 pt-2 text-sm text-cocoa-700 border-t border-cream-100 bg-candy-peachsoft/25 space-y-2">
+              <p><strong>💡 對策：</strong>把指令變成好玩遊戲規則或角色扮演，並善用「儲金幣去 8 月大遊戲日玩攤位」作為正向誘因；若遇到瓶頸，可利用「低難度」降階支架先讓孩子成功。</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white border border-cream-200 overflow-hidden shadow-2xs">
+            <button type="button" onclick="toggleCopingItem(2)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-cream-50 transition-colors">
+              <div class="flex items-center gap-3">
+                <span class="w-9 h-9 rounded-xl bg-candy-mintsoft text-sage-700 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-hand-holding-heart"></i>
+                </span>
+                <div>
+                  <span class="text-xs font-bold text-sage-700 block">困難三・家長信心</span>
+                  <span class="font-bold text-cocoa-900 text-sm sm:text-base">覺得自己唔夠專業，擔心手法錯咗會影響孩子進度？</span>
+                </div>
+              </div>
+              <i id="coping-icon-2" class="fa-solid fa-chevron-down text-cocoa-600 transition-transform duration-200"></i>
+            </button>
+            <div id="coping-body-2" class="hidden px-5 pb-4 pt-2 text-sm text-cocoa-700 border-t border-cream-100 bg-candy-mintsoft/25 space-y-2">
+              <p><strong>💡 對策：</strong>陪伴、眼神接觸與自然互動比「教書」更重要！每個遊戲都附有清晰步驟與引導金句，家長只需照住玩、多讚賞，就是孩子最好的學習夥伴。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: K2 訓練與遊戲 (training)                                    -->
+    <!-- =================================================================== -->
+    <section id="tab-training" data-tab-panel="training" class="tab-panel hidden fade-in space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-candy-mintsoft text-sage-700 border border-candy-mint/40 text-xs font-bold mb-2">🧸 K2（4–5 歲）五大發展範疇・15 個生活化微任務</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-cocoa-900">K2 能力指標與生活訓練庫</h2>
+          <p class="text-sm text-cocoa-600 mt-1">支援<strong>低／中／高三級難度</strong>切換，方便按個別化教育計劃（IEP）支架調整；完成打卡可賺取 <strong>+10 金幣</strong></p>
+        </div>
+        <button type="button" data-goto-tab="checkin" class="cute-btn self-start md:self-auto px-4 py-2.5 rounded-2xl bg-candy-pink hover:bg-warmorange-500 text-white text-xs sm:text-sm font-bold shadow-xs flex items-center gap-2">
+          <span>🪙</span>
+          <span>查看已儲金幣與打卡進度</span>
+        </button>
+      </div>
+
+      <!-- 5 K2 Developmental Milestones Tabs -->
+      <div class="cute-card bg-white p-5 sm:p-6 border border-cream-200 space-y-4">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-base sm:text-lg font-bold text-cocoa-900">K2（4–5 歲）五大範疇能力里程碑與 IEP 彈性調整</h3>
+          <span class="text-xs font-bold text-sage-700 bg-sage-50 px-3 py-1 rounded-full border border-sage-200">點選範疇查看指標</span>
+        </div>
+
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" data-m="writing" onclick="selectK2Milestone('writing')" class="m-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-sage-600 text-white shadow-2xs">
+            ✏️ 寫字與前書寫
+          </button>
+          <button type="button" data-m="cognitive" onclick="selectK2Milestone('cognitive')" class="m-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">
+            🧩 認知能力
+          </button>
+          <button type="button" data-m="social" onclick="selectK2Milestone('social')" class="m-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">
+            💛 社交與情緒
+          </button>
+          <button type="button" data-m="language" onclick="selectK2Milestone('language')" class="m-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">
+            🗣️ 語言及溝通
+          </button>
+          <button type="button" data-m="gross" onclick="selectK2Milestone('gross')" class="m-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">
+            🏃 大肌肉與協調
+          </button>
+        </div>
+
+        <div id="k2-milestone-panel" class="rounded-2xl bg-cream-50 border border-cream-200 p-5">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Filters: Domain + Routine + Batch Difficulty -->
+      <div class="cute-card bg-white p-5 sm:p-6 border border-cream-200 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-base sm:text-lg font-bold text-cocoa-900">
+            15 個生活化訓練微任務（目前顯示 <span id="k2-lib-count" class="text-sage-700">15</span> 個）
+          </h3>
+          <button type="button" onclick="resetLibFilters()" class="self-start sm:self-auto px-3 py-1.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-700 text-xs font-bold">
+            <i class="fa-solid fa-rotate-left mr-1"></i>重設篩選與難度
+          </button>
+        </div>
+
+        <!-- Domain Filter -->
+        <div class="space-y-1.5">
+          <div class="text-xs font-bold text-cocoa-600">1. 按 K2 發展範疇篩選：</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-dom="ALL" onclick="setLibFilter('domain', 'ALL')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sage-600 text-white">全部範疇 (15)</button>
+            <button type="button" data-dom="writing" onclick="setLibFilter('domain', 'writing')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">✏️ 寫字與前書寫 (3)</button>
+            <button type="button" data-dom="cognitive" onclick="setLibFilter('domain', 'cognitive')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🧩 認知能力 (3)</button>
+            <button type="button" data-dom="social" onclick="setLibFilter('domain', 'social')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">💛 社交與情緒 (3)</button>
+            <button type="button" data-dom="language" onclick="setLibFilter('domain', 'language')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🗣️ 語言及溝通 (3)</button>
+            <button type="button" data-dom="gross" onclick="setLibFilter('domain', 'gross')" class="lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🏃 大肌肉與協調 (3)</button>
+          </div>
+        </div>
+
+        <!-- Routine Filter -->
+        <div class="space-y-1.5">
+          <div class="text-xs font-bold text-cocoa-600">2. 按生活日常情境篩選：</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-rou="ALL" onclick="setLibFilter('routine', 'ALL')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-warmorange-500 text-white">全部情境</button>
+            <button type="button" data-rou="食飯" onclick="setLibFilter('routine', '食飯')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🍽️ 食飯</button>
+            <button type="button" data-rou="沖涼" onclick="setLibFilter('routine', '沖涼')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🛁 沖涼</button>
+            <button type="button" data-rou="換衫/摺衫" onclick="setLibFilter('routine', '換衫/摺衫')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">👕 換衫/摺衫</button>
+            <button type="button" data-rou="出街/購物" onclick="setLibFilter('routine', '出街/購物')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🛒 出街/購物</button>
+            <button type="button" data-rou="客廳/睡前" onclick="setLibFilter('routine', '客廳/睡前')" class="lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🌙 客廳/睡前</button>
+          </div>
+        </div>
+
+        <!-- Batch Difficulty Selector -->
+        <div class="space-y-1.5 pt-1 border-t border-cream-100">
+          <div class="text-xs font-bold text-cocoa-600">3. 一鍵批次設定全部卡片難度（亦可在個別卡片內獨立切換）：</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-batch="low" onclick="applyBatchDifficulty('low')" class="lib-diff-batch-btn cute-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🌱 全部：低難度（降階支架）</button>
+            <button type="button" data-batch="medium" onclick="applyBatchDifficulty('medium')" class="lib-diff-batch-btn cute-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white">🌿 全部：中難度（K2 標準）</button>
+            <button type="button" data-batch="high" onclick="applyBatchDifficulty('high')" class="lib-diff-batch-btn cute-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🌳 全部：高難度（升階挑戰）</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 15 Games Grid -->
+      <div id="k2-lib-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: K2 互動小遊戲 (minigames)                                    -->
+    <!-- =================================================================== -->
+    <section id="tab-minigames" data-tab-panel="minigames" class="tab-panel hidden fade-in space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-candy-lavendersoft text-cocoa-900 border border-candy-lavender/60 text-xs font-bold mb-2">🎮 4 款 K2 專屬互動小遊戲</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-cocoa-900">K2 親子互動小遊戲區</h2>
+          <p class="text-sm text-cocoa-600 mt-1">小朋友直接點擊、配對或描畫練習，完成後可一鍵記錄打卡並賺取 <strong>+10 金幣</strong></p>
+        </div>
+
+        <!-- Global Mini-Game Difficulty Switcher -->
+        <div class="flex flex-wrap items-center gap-2 bg-white p-2 rounded-2xl border border-cream-200 shadow-2xs">
+          <span class="text-xs font-bold text-cocoa-700 px-2">小遊戲難度：</span>
+          <button type="button" data-mg-diff="low" onclick="setMiniGameDifficulty('low')" class="mg-diff-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🌱 低難度</button>
+          <button type="button" data-mg-diff="medium" onclick="setMiniGameDifficulty('medium')" class="mg-diff-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white">🌿 中難度</button>
+          <button type="button" data-mg-diff="high" onclick="setMiniGameDifficulty('high')" class="mg-diff-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200">🌳 高難度</button>
+        </div>
+      </div>
+
+      <!-- 4 Mini-Game Selector Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <button type="button" data-mg="seq2" onclick="selectMiniGame('seq2')" class="mg-select-btn cute-btn p-4 rounded-3xl border-2 border-lagoon-500 bg-candy-skysoft/60 text-left transition-all">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-2xl">🗣️</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white text-lagoon-600">第 1 款</span>
+          </div>
+          <div class="font-bold text-cocoa-900 text-base">2 步指令小幫手</div>
+          <p class="text-xs text-cocoa-600 mt-0.5">聽「先……然後……」完成點選任務</p>
+        </button>
+
+        <button type="button" data-mg="sort2" onclick="selectMiniGame('sort2')" class="mg-select-btn cute-btn p-4 rounded-3xl border-2 border-cream-200 bg-white text-left transition-all">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-2xl">🧩</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-100 text-cocoa-700">第 2 款</span>
+          </div>
+          <div class="font-bold text-cocoa-900 text-base">顏色＋形狀雙重分類</div>
+          <p class="text-xs text-cocoa-600 mt-0.5">同時符合顏色與形狀選出圖案</p>
+        </button>
+
+        <button type="button" data-mg="emotion" onclick="selectMiniGame('emotion')" class="mg-select-btn cute-btn p-4 rounded-3xl border-2 border-cream-200 bg-white text-left transition-all">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-2xl">☀️</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-100 text-cocoa-700">第 3 款</span>
+          </div>
+          <div class="font-bold text-cocoa-900 text-base">情緒天氣小偵探</div>
+          <p class="text-xs text-cocoa-600 mt-0.5">配對生活情境情緒與合適回應句</p>
+        </button>
+
+        <button type="button" data-mg="trace" onclick="selectMiniGame('trace')" class="mg-select-btn cute-btn p-4 rounded-3xl border-2 border-cream-200 bg-white text-left transition-all">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-2xl">✏️</span>
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-100 text-cocoa-700">第 4 款</span>
+          </div>
+          <div class="font-bold text-cocoa-900 text-base">前書寫運筆軌跡小畫板</div>
+          <p class="text-xs text-cocoa-600 mt-0.5">滑鼠或手指描畫直線、波浪與圖形</p>
+        </button>
+      </div>
+
+      <!-- Mini-Game 1 Panel: 2-Step Command Helper -->
+      <div id="mg-panel-seq2" class="mg-panel cute-card bg-white p-6 sm:p-8 border border-cream-200 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-cream-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-xl font-bold text-cocoa-900">🗣️ 2 步指令小幫手</h3>
+              <span id="seq2-diff-badge" class="px-2.5 py-0.5 rounded-full bg-lagoon-100 text-lagoon-700 text-xs font-bold">🌿 中難度</span>
+            </div>
+            <p class="text-xs sm:text-sm text-cocoa-600 mt-1">訓練 K2 聽覺理解與順序記憶：依指示點選對應物品或位置</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-candy-lemonsoft text-cocoa-900 text-xs font-bold">得分：<span id="seq2-score">0</span> 題</span>
+            <button type="button" onclick="initSeq2Round()" class="cute-btn px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-800 text-xs font-bold">
+              <i class="fa-solid fa-shuffle mr-1"></i>出新題目
+            </button>
+          </div>
+        </div>
+
+        <!-- Instruction Banner -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-candy-skysoft/70 border-2 border-candy-sky flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-bold text-lagoon-600 mb-0.5">📢 任務指令：</div>
+            <div id="seq2-instruction-text" class="text-base sm:text-xl font-bold text-cocoa-900">載入指令中…</div>
+            <div id="seq2-step-progress" class="text-xs font-semibold text-cocoa-700 mt-1">進度：第 1 / 2 步</div>
+          </div>
+          <div id="seq2-feedback-pill" class="px-4 py-2.5 rounded-2xl bg-white border border-cream-200 text-xs sm:text-sm font-bold text-cocoa-800 shrink-0 text-center">
+            等待點選中…
+          </div>
+        </div>
+
+        <!-- Scene Items Grid -->
+        <div id="seq2-scene-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-cream-100">
+          <span class="text-xs text-cocoa-600">💡 家長引導：可先陪小朋友讀出指令，再鼓勵佢自己指認。</span>
+          <button type="button" onclick="logMiniGameToTracker('2 步指令小幫手', '語言及溝通', '完成聆聽與順序點選挑戰，指令理解力進步！')" class="cute-btn px-4 py-2.5 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-bold shadow-xs">
+            <i class="fa-solid fa-stamp mr-1"></i>完成打卡並賺 +10 金幣
+          </button>
+        </div>
+      </div>
+
+      <!-- Mini-Game 2 Panel: Dual-Attribute Classifier -->
+      <div id="mg-panel-sort2" class="mg-panel hidden cute-card bg-white p-6 sm:p-8 border border-cream-200 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-cream-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-xl font-bold text-cocoa-900">🧩 顏色＋形狀雙重分類</h3>
+              <span id="sort2-diff-badge" class="px-2.5 py-0.5 rounded-full bg-lagoon-100 text-lagoon-700 text-xs font-bold">🌿 中難度</span>
+            </div>
+            <p class="text-xs sm:text-sm text-cocoa-600 mt-1">訓練 K2 多屬性觀察與分類能力：同時符合顏色與形狀條件才揀選</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-candy-lemonsoft text-cocoa-900 text-xs font-bold">過關：<span id="sort2-score">0</span> 次</span>
+            <button type="button" onclick="initSort2Round()" class="cute-btn px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-800 text-xs font-bold">
+              <i class="fa-solid fa-rotate mr-1"></i>換一組圖案
+            </button>
+          </div>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-candy-mintsoft/70 border-2 border-candy-mint flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-bold text-sage-700 mb-0.5">🎯 雙重分類條件：</div>
+            <div id="sort2-rule-text" class="text-base sm:text-lg font-bold text-cocoa-900">載入條件中…</div>
+            <div id="sort2-sub-hint" class="text-xs text-cocoa-700 mt-1"></div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span id="sort2-found-badge" class="px-3 py-1.5 rounded-xl bg-white border border-cream-200 text-xs font-bold text-cocoa-800">已揀 0 個</span>
+            <button type="button" onclick="checkSort2Answer()" class="cute-btn px-4 py-2 rounded-xl bg-lagoon-600 hover:bg-lagoon-700 text-white text-xs sm:text-sm font-bold shadow-2xs">
+              核對答案
+            </button>
+          </div>
+        </div>
+
+        <div id="sort2-items-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div id="sort2-feedback-box" class="hidden p-4 rounded-2xl text-xs sm:text-sm font-bold"></div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-cream-100">
+          <span class="text-xs text-cocoa-600">💡 家長引導：問問小朋友「呢個係咩顏色？係咩形狀？兩個都啱未？」</span>
+          <button type="button" onclick="logMiniGameToTracker('顏色＋形狀雙重分類', '認知能力', '練習同時按顏色與形狀篩選圖案，專注力與分類能力提升！')" class="cute-btn px-4 py-2.5 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-bold shadow-xs">
+            <i class="fa-solid fa-stamp mr-1"></i>完成打卡並賺 +10 金幣
+          </button>
+        </div>
+      </div>
+
+      <!-- Mini-Game 3 Panel: Emotion Weather Detective -->
+      <div id="mg-panel-emotion" class="mg-panel hidden cute-card bg-white p-6 sm:p-8 border border-cream-200 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-cream-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-xl font-bold text-cocoa-900">☀️ 情緒天氣小偵探</h3>
+              <span id="emotion-diff-badge" class="px-2.5 py-0.5 rounded-full bg-lagoon-100 text-lagoon-700 text-xs font-bold">🌿 中難度</span>
+            </div>
+            <p class="text-xs sm:text-sm text-cocoa-600 mt-1">透過生活情境認識情緒天氣，並學習安全、清晰的表達句式</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1.5 rounded-xl bg-candy-lemonsoft text-cocoa-900 text-xs font-bold">成功配對：<span id="emotion-score">0</span> 次</span>
+            <button type="button" onclick="nextEmotionScenario()" class="cute-btn px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-800 text-xs font-bold">
+              <i class="fa-solid fa-forward-step mr-1"></i>下一個情境
+            </button>
+          </div>
+        </div>
+
+        <!-- Scenario Box -->
+        <div class="p-5 rounded-2xl bg-candy-peachsoft/70 border-2 border-warmorange-200 space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-warmorange-600">📖 生活小故事：</span>
+            <span id="emotion-scenario-tag" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-white text-cocoa-800">情境 1 / 4</span>
+          </div>
+          <h4 id="emotion-scenario-title" class="text-lg font-bold text-cocoa-900">情境標題</h4>
+          <p id="emotion-scenario-desc" class="text-sm text-cocoa-800 leading-relaxed">情境描述</p>
+        </div>
+
+        <!-- Step 1: Pick Emotion Weather -->
+        <div class="space-y-2">
+          <div class="text-xs sm:text-sm font-bold text-cocoa-900">第一步：呢個時候心入面係邊一種「情緒天氣」？</div>
+          <div id="emotion-weather-choices" class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Step 2: Pick Response Sentence (Medium / High) -->
+        <div id="emotion-response-section" class="space-y-2">
+          <div class="text-xs sm:text-sm font-bold text-cocoa-900">第二步：揀一句最合適嘅回應或做法：</div>
+          <div id="emotion-response-choices" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div id="emotion-feedback-box" class="hidden p-4 rounded-2xl bg-cream-50 border border-cream-200 text-xs sm:text-sm text-cocoa-900 leading-relaxed"></div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-cream-100">
+          <span class="text-xs text-cocoa-600">💡 家長引導：睡前或放學後都可以用「今日情緒天氣係點？」同小朋友傾計。</span>
+          <button type="button" onclick="logMiniGameToTracker('情緒天氣小偵探', '社交與情緒', '練習辨識情緒天氣並挑選合適表達句，情緒覺察力更強！')" class="cute-btn px-4 py-2.5 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-bold shadow-xs">
+            <i class="fa-solid fa-stamp mr-1"></i>完成打卡並賺 +10 金幣
+          </button>
+        </div>
+      </div>
+
+      <!-- Mini-Game 4 Panel: Pre-Writing Tracing Canvas -->
+      <div id="mg-panel-trace" class="mg-panel hidden cute-card bg-white p-6 sm:p-8 border border-cream-200 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-cream-100">
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-xl font-bold text-cocoa-900">✏️ 前書寫運筆軌跡小畫板</h3>
+              <span id="trace-diff-badge" class="px-2.5 py-0.5 rounded-full bg-lagoon-100 text-lagoon-700 text-xs font-bold">🌿 中難度</span>
+            </div>
+            <p class="text-xs sm:text-sm text-cocoa-600 mt-1">支援滑鼠與手指觸控描畫！由橙色起點出發，練習手眼協調與筆劃方向</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="clearTraceCanvas()" class="cute-btn px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-800 text-xs font-bold">
+              <i class="fa-solid fa-eraser mr-1"></i>清除重畫
+            </button>
+          </div>
+        </div>
+
+        <!-- Toolbar: Pattern + Color + Stroke Size -->
+        <div class="flex flex-wrap items-center justify-between gap-4 p-3.5 rounded-2xl bg-cream-50 border border-cream-200">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-xs font-bold text-cocoa-700 mr-1">軌跡：</span>
+            <button type="button" data-pat="straight" onclick="setTracePattern('straight')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white">直線</button>
+            <button type="button" data-pat="diagonal" onclick="setTracePattern('diagonal')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">斜線</button>
+            <button type="button" data-pat="cross" onclick="setTracePattern('cross')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">交叉</button>
+            <button type="button" data-pat="wave" onclick="setTracePattern('wave')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">波浪線</button>
+            <button type="button" data-pat="circle" onclick="setTracePattern('circle')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">圓形</button>
+            <button type="button" data-pat="square" onclick="setTracePattern('square')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">正方形</button>
+            <button type="button" data-pat="stroke1" onclick="setTracePattern('stroke1')" class="trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200">筆劃（一／十）</button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="flex items-center gap-1.5">
+              <span class="text-xs font-bold text-cocoa-700">筆色：</span>
+              <button type="button" onclick="setTraceColor('#2E7259', this)" class="trace-color-btn w-6 h-6 rounded-full bg-sage-600 ring-2 ring-offset-2 ring-cocoa-800" title="薄荷綠"></button>
+              <button type="button" onclick="setTraceColor('#2F7BB0', this)" class="trace-color-btn w-6 h-6 rounded-full bg-lagoon-600" title="天藍色"></button>
+              <button type="button" onclick="setTraceColor('#E8742E', this)" class="trace-color-btn w-6 h-6 rounded-full bg-warmorange-500" title="暖橙色"></button>
+              <button type="button" onclick="setTraceColor('#46382E', this)" class="trace-color-btn w-6 h-6 rounded-full bg-cocoa-800" title="可可深棕"></button>
+            </div>
+            <div class="flex items-center gap-1">
+              <span class="text-xs font-bold text-cocoa-700">粗幼：</span>
+              <button type="button" onclick="setTraceSize(6, this)" class="trace-size-btn px-2 py-1 rounded-lg text-xs font-bold bg-white border border-cream-200 text-cocoa-700">幼</button>
+              <button type="button" onclick="setTraceSize(9, this)" class="trace-size-btn px-2 py-1 rounded-lg text-xs font-bold bg-cocoa-800 text-white">中</button>
+              <button type="button" onclick="setTraceSize(14, this)" class="trace-size-btn px-2 py-1 rounded-lg text-xs font-bold bg-white border border-cream-200 text-cocoa-700">粗</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="trace-difficulty-guide" class="p-3.5 rounded-2xl bg-candy-lemonsoft/70 border border-candy-lemon text-xs sm:text-sm text-cocoa-900"></div>
+
+        <!-- Drawing Canvas Wrapper -->
+        <div class="w-full h-72 sm:h-80 rounded-3xl border-2 border-dashed border-sage-300 bg-cream-50/70 overflow-hidden relative touch-none">
+          <canvas id="trace-canvas" class="w-full h-full block cursor-crosshair"></canvas>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-cream-100">
+          <span class="text-xs text-cocoa-600">🟠 橙色圓點為建議起筆位置，描完後可以撳「清除重畫」或「完成打卡」。</span>
+          <button type="button" onclick="completeTracePractice()" class="cute-btn px-4 py-2.5 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-bold shadow-xs">
+            <i class="fa-solid fa-stamp mr-1"></i>完成運筆打卡並賺 +10 金幣
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 4: 21天打卡與教具站 (checkin)                                   -->
+    <!-- =================================================================== -->
+    <section id="tab-checkin" data-tab-panel="checkin" class="tab-panel hidden fade-in space-y-8">
+      <!-- Part A: 21-Day Habit Stamp Board + Coin Wallet -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 cute-card bg-white p-6 sm:p-8 border border-cream-200">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-cream-100">
+            <div>
+              <div class="flex items-center gap-2 flex-wrap mb-1.5">
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-candy-pinksoft text-cocoa-900 border border-candy-pink/40 text-xs font-bold">
+                  <span>🌸</span> 21天微習慣集點
+                </span>
+                <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-candy-lemonsoft text-cocoa-900 border border-candy-lemon text-xs font-bold">
+                  <span>🪙</span> 每次打卡 +10 金幣
+                </span>
+              </div>
+              <h2 class="text-2xl font-bold text-cocoa-900">21天微習慣打卡賺金幣</h2>
+              <p class="text-sm text-cocoa-600 mt-1">點擊任意未蓋印的「Day」方格即可打卡並獲得 <strong>+10 金幣</strong>！</p>
+            </div>
+            <button type="button" onclick="openResetModal()" class="cute-btn self-start sm:self-center px-3.5 py-2 rounded-2xl bg-cream-100 hover:bg-cream-200 text-cocoa-700 text-xs font-bold flex items-center gap-1.5 shrink-0">
+              <i class="fa-solid fa-rotate-left"></i>
+              <span>重置示範進度</span>
+            </button>
+          </div>
+
+          <!-- Coin Wallet Strip -->
+          <div class="my-4 p-4 rounded-2xl bg-gradient-to-r from-candy-lemonsoft via-cream-100 to-candy-pinksoft border-2 border-candy-lemon flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-candy-lemon text-cocoa-900 flex items-center justify-center text-2xl shadow-2xs float-slow">
+                🪙
+              </div>
+              <div>
+                <div class="text-xs font-bold text-cocoa-700">目前持有金幣餘額</div>
+                <div class="text-xl font-bold text-cocoa-900">
+                  <span class="coin-balance-display">0</span> 枚金幣
+                  <span class="text-xs font-semibold text-sage-700">（累計已賺：<span id="coin-earned-total">0</span> 枚）</span>
+                </div>
+              </div>
+            </div>
+            <button type="button" data-goto-tab="carnival" class="cute-btn px-4 py-2.5 rounded-2xl bg-warmorange-500 hover:bg-warmorange-600 text-white text-xs sm:text-sm font-bold shadow-2xs shrink-0">
+              🎡 前往 8月大遊戲日兌換
+            </button>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="my-5 p-4 rounded-2xl bg-cream-50 border border-cream-200">
+            <div class="flex items-center justify-between text-sm font-bold mb-2">
+              <span class="text-cocoa-800">目前累積打卡天數：<span id="tracker-days-text" class="text-sage-600 text-lg">0</span> / 21 天</span>
+              <span id="tracker-pct-text" class="text-warmorange-600">0%</span>
+            </div>
+            <div class="w-full h-3.5 bg-cream-200 rounded-full overflow-hidden">
+              <div id="tracker-progress-bar" class="h-full bg-gradient-to-r from-sage-500 via-lagoon-500 to-warmorange-500 rounded-full transition-all duration-500" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- 21 Stamp Cells Grid -->
+          <div id="stamp-board-grid" class="grid grid-cols-3 sm:grid-cols-7 gap-3">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Right Col: Badges & Practice Notes -->
+        <div class="space-y-6">
+          <div class="cute-card bg-white p-6 border border-cream-200">
+            <h3 class="text-lg font-bold text-cocoa-900 mb-1 flex items-center gap-2">
+              <i class="fa-solid fa-trophy text-warmorange-500"></i>
+              <span>三大成就徽章</span>
+            </h3>
+            <p class="text-xs text-cocoa-600 mb-4">累積指定打卡天數即可點亮徽章！</p>
+            <div class="space-y-3">
+              <div id="badge-card-3" class="p-3.5 rounded-2xl border border-cream-200 bg-cream-50/70 flex items-center gap-3 opacity-60 transition-all">
+                <div class="w-11 h-11 rounded-2xl bg-candy-skysoft text-lagoon-600 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-handshake-angle"></i>
+                </div>
+                <div class="flex-grow">
+                  <div class="flex items-center justify-between gap-1">
+                    <h4 class="font-bold text-sm text-cocoa-900">新手神隊友</h4>
+                    <span class="badge-pill text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-200 text-cocoa-700">3 天解鎖</span>
+                  </div>
+                  <p class="text-xs text-cocoa-600 mt-0.5">踏出第一步！換領 K2 獎勵貼紙包</p>
+                </div>
+              </div>
+
+              <div id="badge-card-10" class="p-3.5 rounded-2xl border border-cream-200 bg-cream-50/70 flex items-center gap-3 opacity-60 transition-all">
+                <div class="w-11 h-11 rounded-2xl bg-candy-mintsoft text-sage-700 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-gamepad"></i>
+                </div>
+                <div class="flex-grow">
+                  <div class="flex items-center justify-between gap-1">
+                    <h4 class="font-bold text-sm text-cocoa-900">生活遊戲王</h4>
+                    <span class="badge-pill text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-200 text-cocoa-700">10 天解鎖</span>
+                  </div>
+                  <p class="text-xs text-cocoa-600 mt-0.5">習慣漸成！優先預約熱門教具包</p>
+                </div>
+              </div>
+
+              <div id="badge-card-21" class="p-3.5 rounded-2xl border border-cream-200 bg-cream-50/70 flex items-center gap-3 opacity-60 transition-all">
+                <div class="w-11 h-11 rounded-2xl bg-candy-lemonsoft text-warmorange-600 flex items-center justify-center text-lg shrink-0">
+                  <i class="fa-solid fa-crown"></i>
+                </div>
+                <div class="flex-grow">
+                  <div class="flex items-center justify-between gap-1">
+                    <h4 class="font-bold text-sm text-cocoa-900">家居訓練之星</h4>
+                    <span class="badge-pill text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-200 text-cocoa-700">21 天解鎖</span>
+                  </div>
+                  <p class="text-xs text-cocoa-600 mt-0.5">全勤達標！獲頒 8 月大遊戲日嘉許狀</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cute-card bg-white p-6 border border-cream-200">
+            <h3 class="text-lg font-bold text-cocoa-900 mb-3 flex items-center gap-2">
+              <i class="fa-solid fa-book-open text-sage-600"></i>
+              <span>親子觀察筆記本</span>
+            </h3>
+            <div id="tracker-notes-feed" class="space-y-2.5 max-h-64 overflow-y-auto pr-1">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: Toy Borrowing Station & Baseline Survey -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left 7 Cols: Toy Station -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-candy-mintsoft text-sage-700 text-xs font-bold mb-1.5">🧰 中心教具借用站</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-cocoa-900">家居訓練教具借用站</h3>
+            <p class="text-sm text-cocoa-600 mt-0.5">免費外借 2 星期，陪小朋友在家輕鬆做 K2 微訓練</p>
+          </div>
+
+          <div id="toy-kits-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Rendered by JS -->
+          </div>
+
+          <div class="cute-card bg-white p-5 border border-cream-200">
+            <div class="flex items-center justify-between mb-3">
+              <h4 class="font-bold text-cocoa-900 text-sm sm:text-base flex items-center gap-2">
+                <i class="fa-solid fa-clipboard-list text-lagoon-600"></i>
+                <span>近期教具預約紀錄</span>
+              </h4>
+              <span id="reservation-count-badge" class="px-2.5 py-0.5 rounded-full bg-lagoon-50 text-lagoon-600 text-xs font-bold">1 筆預約</span>
+            </div>
+            <div id="reservation-list" class="space-y-2 max-h-56 overflow-y-auto pr-1">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Baseline Questionnaire -->
+        <div class="lg:col-span-5 cute-card bg-white p-6 border border-cream-200">
+          <span class="inline-block px-3 py-1 rounded-full bg-candy-peachsoft text-warmorange-600 text-xs font-bold mb-1.5">📝 3月基線需求調查</span>
+          <h3 class="text-xl font-bold text-cocoa-900 mb-1">家長基線需求問卷</h3>
+          <p class="text-xs text-cocoa-600 mb-4">填寫後即時為您生成專屬的 5 分鐘家居訓練與教具建議</p>
+
+          <form id="baseline-survey-form" onsubmit="handleBaselineSubmit(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs sm:text-sm font-bold text-cocoa-900 mb-2">1. 目前在家進行訓練時，最常遇到邊啲困難？（可複選）</label>
+              <div class="space-y-2">
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-200 cursor-pointer text-xs sm:text-sm text-cocoa-800">
+                  <input type="checkbox" name="barriers" value="時間不足" checked class="w-4 h-4 accent-sage-600 rounded" />
+                  <span>時間不足（雙職／照顧其他家人）</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-200 cursor-pointer text-xs sm:text-sm text-cocoa-800">
+                  <input type="checkbox" name="barriers" value="不知從何入手" class="w-4 h-4 accent-sage-600 rounded" />
+                  <span>不知從何入手／怕手法唔啱</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-200 cursor-pointer text-xs sm:text-sm text-cocoa-800">
+                  <input type="checkbox" name="barriers" value="孩子抗拒" class="w-4 h-4 accent-sage-600 rounded" />
+                  <span>孩子在家抗拒／容易分心</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-2.5 rounded-xl bg-cream-50 hover:bg-cream-100 border border-cream-200 cursor-pointer text-xs sm:text-sm text-cocoa-800">
+                  <input type="checkbox" name="barriers" value="家中缺乏教具" class="w-4 h-4 accent-sage-600 rounded" />
+                  <span>家中缺乏合適教具</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label for="survey-k2-domain" class="block text-xs sm:text-sm font-bold text-cocoa-900 mb-1.5">2. 最想優先加強邊一個 K2 範疇？</label>
+              <select id="survey-k2-domain" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-semibold text-cocoa-900 focus:outline-none focus:border-sage-500">
+                <option value="writing">✏️ 寫字與前書寫（小肌肉）</option>
+                <option value="cognitive">🧩 認知能力（數概念與分類）</option>
+                <option value="social">💛 社交與情緒（輪候與表達）</option>
+                <option value="language">🗣️ 語言及溝通（句子與指令）</option>
+                <option value="gross">🏃 大肌肉與身體協調（平衡與跳躍）</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="survey-freq" class="block text-xs sm:text-sm font-bold text-cocoa-900 mb-1.5">3. 目前每週大約可以進行幾多次生活微訓練？</label>
+              <select id="survey-freq" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-semibold text-cocoa-900 focus:outline-none focus:border-sage-500">
+                <option value="1-2">每週 1–2 次（先由週末或兩日開始）</option>
+                <option value="3-4" selected>每週 3–4 次（隔日生活融入）</option>
+                <option value="5+">每週 5 次或以上（建立穩定每日習慣）</option>
+              </select>
+            </div>
+
+            <button type="submit" class="cute-btn w-full py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-sm shadow-xs flex items-center justify-center gap-2">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>生成專屬支援方案</span>
+            </button>
+          </form>
+
+          <div id="personalized-plan-box" class="hidden mt-5 p-4 rounded-2xl bg-candy-mintsoft/70 border border-candy-mint space-y-2.5 fade-in">
+            <h4 class="font-bold text-cocoa-900 text-sm flex items-center gap-1.5">
+              <span>🌟</span> 專屬家庭支援建議
+            </h4>
+            <div id="personalized-plan-content" class="text-xs sm:text-sm text-cocoa-800 leading-relaxed space-y-1.5"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 5: 8月大遊戲日 (carnival)                                      -->
+    <!-- =================================================================== -->
+    <section id="tab-carnival" data-tab-panel="carnival" class="tab-panel hidden fade-in space-y-6">
+      <!-- Carnival Banner -->
+      <div class="cute-card bg-gradient-to-r from-candy-pinksoft via-candy-lemonsoft to-candy-mintsoft border-2 border-candy-pink/35 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white text-cocoa-900 border border-candy-pink/40 text-xs font-bold shadow-2xs">
+            <span>🎪</span> 8 月總結活動・冒險樂園式嘉年華
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-cocoa-900">8月大遊戲日・金幣冒險樂園 🎡</h2>
+          <p class="text-sm text-cocoa-700 leading-relaxed">
+            小朋友喺 3–8 月完成打卡、生活訓練或互動小遊戲賺到嘅<strong>金幣</strong>，可以喺 8 月大遊戲日到 6 個冒險樂園攤位花費金幣兌換遊玩，仲會收到可愛攤位挑戰結果同票券紀錄！
+          </p>
+        </div>
+
+        <!-- Wallet Card -->
+        <div class="bg-white rounded-3xl p-5 border-2 border-candy-lemon shadow-sm flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-stretch justify-between gap-3 shrink-0 min-w-[245px]">
+          <div>
+            <div class="text-xs font-bold text-cocoa-600">小朋友現有金幣</div>
+            <div class="text-3xl font-bold text-warmorange-600 mt-0.5 flex items-center gap-2">
+              <span>🪙</span>
+              <span class="coin-balance-display">0</span>
+              <span class="text-sm font-bold text-cocoa-700">枚</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <button type="button" onclick="addDemoBonusCoins(20)" class="cute-btn px-3 py-1.5 rounded-xl bg-candy-lemonsoft hover:bg-candy-lemon text-cocoa-900 text-xs font-bold border border-candy-lemon">
+              +20 體驗金幣
+            </button>
+            <button type="button" onclick="resetCarnivalPlays()" class="cute-btn px-3 py-1.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-cocoa-700 text-xs font-bold">
+              重設票券紀錄
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Latest Booth Outcome Banner -->
+      <div id="carnival-latest-outcome" class="hidden cute-card bg-white p-5 border-2 border-candy-mint fade-in">
+        <!-- Populated when a booth is played -->
+      </div>
+
+      <!-- Real Playable Booth Arena (Appears when a player enters a booth) -->
+      <div id="carnival-play-arena" class="hidden cute-card bg-white p-6 sm:p-8 border-2 border-candy-pink/60 space-y-5 fade-in">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-cream-100">
+          <div class="flex items-center gap-3">
+            <span id="arena-booth-emoji" class="text-3xl float-slow">🎪</span>
+            <div>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-candy-pinksoft text-cocoa-900">🎮 冒險樂園攤位進行中</span>
+              <h3 id="arena-booth-title" class="text-xl sm:text-2xl font-bold text-cocoa-900 mt-0.5">攤位名稱</h3>
+            </div>
+          </div>
+          <button type="button" onclick="closeCarnivalArena()" class="cute-btn self-start sm:self-center px-4 py-2 rounded-2xl bg-cream-100 hover:bg-cream-200 text-cocoa-800 text-xs font-bold flex items-center gap-1.5">
+            <i class="fa-solid fa-door-open"></i>
+            <span>離開攤位</span>
+          </button>
+        </div>
+
+        <div id="arena-game-body" class="space-y-4">
+          <!-- Dynamic playable booth UI rendered by JS -->
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left 8 Cols: 6 Carnival Booths -->
+        <div class="lg:col-span-8 space-y-4">
+          <div class="flex items-center justify-between px-1 flex-wrap gap-2">
+            <h3 class="text-lg font-bold text-cocoa-900 flex items-center gap-2">
+              <span>🎯</span> 冒險樂園 6 大遊戲攤位
+            </h3>
+            <span class="text-xs font-bold text-cocoa-600">點擊「花費金幣遊玩」即可體驗</span>
+          </div>
+
+          <div id="carnival-booths-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Right 4 Cols: Passes & Coin Ledger -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="cute-card bg-white p-6 border border-cream-200 space-y-3">
+            <h3 class="text-base font-bold text-cocoa-900 flex items-center gap-2">
+              <span>🎟️</span> 已兌換／已遊玩攤位票券
+            </h3>
+            <div id="carnival-passes-list" class="space-y-2.5 max-h-64 overflow-y-auto pr-1">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <div class="cute-card bg-white p-6 border border-cream-200 space-y-3">
+            <h3 class="text-base font-bold text-cocoa-900 flex items-center gap-2">
+              <span>🪙</span> 金幣收支小紀錄
+            </h3>
+            <div id="coin-ledger-list" class="space-y-2 max-h-64 overflow-y-auto pr-1">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-cream-100 border-t border-cream-200 mt-12 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cocoa-600">
+      <div class="flex items-center gap-2 font-bold text-cocoa-800">
+        <span>🌸</span>
+        <span>香港早期訓練中心（EETC）｜3–8月家居訓練計劃暨 8月大遊戲日平台</span>
+      </div>
+      <div>
+        <span>跨專業協作：言語治療 (ST) ・ 職業治療 (OT) ・ 物理治療 (PT) ・ 特殊幼兒工作員 (SCCW)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: K2 示範步驟圖解與打卡賺金幣彈窗                                -->
+  <!-- ===================================================================== -->
+  <div id="demo-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa-900/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-xl border border-cream-200 fade-in">
+      <div class="sticky top-0 z-10 flex items-center justify-between px-6 py-4 bg-cream-50 border-b border-cream-200">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span id="dm-domain-badge" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-sage-100 text-sage-700">範疇</span>
+          <span id="dm-routine-badge" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-warmorange-100 text-warmorange-600">情境</span>
+        </div>
+        <button type="button" onclick="closeDemoModal()" class="w-8 h-8 rounded-full bg-cream-200/80 hover:bg-cream-200 text-cocoa-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <div>
+          <h3 id="dm-title" class="text-xl sm:text-2xl font-bold text-cocoa-900">遊戲標題</h3>
+          <p class="text-xs text-cocoa-600 mt-1"><i class="fa-solid fa-bag-shopping text-sage-600 mr-1"></i>所需家居物品：<span id="dm-materials" class="font-semibold text-cocoa-800"></span></p>
+        </div>
+
+        <!-- Difficulty Switcher Inside Modal -->
+        <div class="p-3.5 rounded-2xl bg-cream-50 border border-cream-200 space-y-2">
+          <div class="text-xs font-bold text-cocoa-700 flex items-center justify-between">
+            <span>選擇此活動的難度級別：</span>
+            <span id="dm-diff-tag" class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-lagoon-100 text-lagoon-600">中難度</span>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" id="dm-btn-low" onclick="selectModalDifficulty('low')" class="py-2 px-3 rounded-xl text-xs font-bold border transition-all">🌱 低難度</button>
+            <button type="button" id="dm-btn-medium" onclick="selectModalDifficulty('medium')" class="py-2 px-3 rounded-xl text-xs font-bold border transition-all">🌿 中難度</button>
+            <button type="button" id="dm-btn-high" onclick="selectModalDifficulty('high')" class="py-2 px-3 rounded-xl text-xs font-bold border transition-all">🌳 高難度</button>
+          </div>
+          <p id="dm-diff-summary" class="text-xs text-cocoa-800 leading-relaxed pt-1"></p>
+        </div>
+
+        <!-- 1-Minute Steps -->
+        <div class="rounded-2xl bg-gradient-to-br from-cocoa-800 to-cocoa-900 text-white p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-warmorange-500 text-white">
+              <i class="fa-solid fa-film mr-1"></i> 1 分鐘示範步驟圖解
+            </span>
+            <button type="button" onclick="playStepAnimation()" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-semibold flex items-center gap-1.5">
+              <i class="fa-solid fa-play"></i> <span>動態演示</span>
+            </button>
+          </div>
+          <div id="dm-steps-visual" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+        </div>
+
+        <!-- K2 Indicator & Quote -->
+        <div class="p-4 rounded-2xl bg-candy-skysoft/70 border border-candy-sky space-y-1">
+          <div class="text-xs font-bold text-lagoon-600">🎯 對應 K2（4–5歲）能力指標與 IEP 焦點：</div>
+          <p id="dm-k2-indicator" class="text-sm font-semibold text-cocoa-900 leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-candy-peachsoft/70 border border-warmorange-200 space-y-1">
+          <div class="text-xs font-bold text-warmorange-600">💬 家長引導金句：</div>
+          <p id="dm-golden-quote" class="text-sm text-cocoa-800 leading-relaxed"></p>
+        </div>
+
+        <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
+          <button type="button" onclick="completeAndStampFromDemo()" class="cute-btn flex-grow py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-sm shadow-sm flex items-center justify-center gap-2">
+            <span>🪙</span>
+            <span>完成練習並打卡（+10 金幣）</span>
+          </button>
+          <button type="button" onclick="closeDemoModal()" class="px-5 py-3 rounded-2xl bg-cream-100 hover:bg-cream-200 text-cocoa-700 font-bold text-sm">
+            關閉
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: 21天打卡紀錄小彈窗                                           -->
+  <!-- ===================================================================== -->
+  <div id="checkin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa-900/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-xl border border-cream-200 fade-in">
+      <div class="flex items-center justify-between px-6 py-4 bg-cream-50 border-b border-cream-200">
+        <h3 id="ci-modal-title" class="font-bold text-cocoa-900 text-lg">Day 1 打卡紀錄</h3>
+        <button type="button" onclick="closeCheckinModal()" class="w-8 h-8 rounded-full bg-cream-200/80 hover:bg-cream-200 text-cocoa-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="ci-form" onsubmit="submitDayCheckin(event)" class="p-6 space-y-4">
+        <input type="hidden" id="ci-day-input" />
+        <div>
+          <label for="ci-domain-select" class="block text-xs font-bold text-cocoa-700 mb-1.5">今天練習的 K2 發展範疇：</label>
+          <select id="ci-domain-select" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm font-semibold text-cocoa-900">
+            <option value="寫字與前書寫">✏️ 寫字與前書寫（小肌肉）</option>
+            <option value="認知能力">🧩 認知能力（數概念與分類）</option>
+            <option value="社交與情緒">💛 社交與情緒（輪候與表達）</option>
+            <option value="語言及溝通">🗣️ 語言及溝通（句子與指令）</option>
+            <option value="大肌肉與協調">🏃 大肌肉與身體協調（平衡與跳躍）</option>
+          </select>
+        </div>
+        <div>
+          <label for="ci-note-input" class="block text-xs font-bold text-cocoa-700 mb-1.5">簡短親子觀察筆記：</label>
+          <textarea id="ci-note-input" rows="3" placeholder="例如：今日食飯前玩咗衣夾尋寶，小朋友好專心夾起紙巾！" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm text-cocoa-900"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeCheckinModal()" class="px-4 py-2.5 rounded-xl bg-cream-100 text-cocoa-700 text-sm font-bold">取消</button>
+          <button type="submit" class="cute-btn px-5 py-2.5 rounded-xl bg-warmorange-500 hover:bg-warmorange-600 text-white text-sm font-bold shadow-xs flex items-center gap-1.5">
+            <span>🪙</span>
+            <span>蓋印並賺 +10 金幣</span>
+          </button>
+        </div>
+      </form>
+
+      <div id="ci-view-box" class="hidden p-6 space-y-4">
+        <div class="p-4 rounded-2xl bg-sage-50 border border-sage-200 space-y-2">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div class="flex items-center gap-1.5">
+              <span id="ci-view-domain" class="px-2.5 py-0.5 rounded-full bg-sage-600 text-white text-xs font-bold">範疇</span>
+              <span id="ci-view-difficulty" class="px-2.5 py-0.5 rounded-full bg-lagoon-100 text-lagoon-700 text-xs font-bold">中難度</span>
+            </div>
+            <span id="ci-view-date" class="text-xs text-cocoa-600">日期</span>
+          </div>
+          <p id="ci-view-note" class="text-sm text-cocoa-900 leading-relaxed pt-1"></p>
+        </div>
+        <div class="flex items-center justify-between pt-1">
+          <button type="button" onclick="removeDayStamp()" class="px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-warmorange-100 text-warmorange-600 text-xs font-bold">
+            取消此日印章
+          </button>
+          <button type="button" onclick="closeCheckinModal()" class="px-5 py-2 rounded-xl bg-sage-600 text-white text-sm font-bold">
+            完成
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: 教具預約借用彈窗                                             -->
+  <!-- ===================================================================== -->
+  <div id="toy-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa-900/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-xl border border-cream-200 fade-in">
+      <div class="flex items-center justify-between px-6 py-4 bg-cream-50 border-b border-cream-200">
+        <h3 class="font-bold text-cocoa-900 text-lg">預約借用 K2 家居教具包</h3>
+        <button type="button" onclick="closeToyModal()" class="w-8 h-8 rounded-full bg-cream-200/80 hover:bg-cream-200 text-cocoa-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <form onsubmit="submitToyReservation(event)" class="p-6 space-y-4">
+        <input type="hidden" id="tm-toy-id" />
+        <div class="p-3.5 rounded-2xl bg-sage-50 border border-sage-200">
+          <span class="text-xs font-bold text-sage-700">擬預約教具包：</span>
+          <div id="tm-toy-name" class="font-bold text-cocoa-900 text-base mt-0.5"></div>
+        </div>
+        <div>
+          <label for="tm-child-name" class="block text-xs font-bold text-cocoa-700 mb-1">幼兒姓名（及組別）*</label>
+          <input type="text" id="tm-child-name" required placeholder="例如：林子軒（K2 彩虹組）" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm" />
+        </div>
+        <div>
+          <label for="tm-pickup-date" class="block text-xs font-bold text-cocoa-700 mb-1">領取日期 *</label>
+          <input type="date" id="tm-pickup-date" required class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-200 text-sm" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeToyModal()" class="px-4 py-2.5 rounded-xl bg-cream-100 text-cocoa-700 text-sm font-bold">取消</button>
+          <button type="submit" class="cute-btn px-5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-bold shadow-xs">確認預約</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 4: 重置示範進度確認彈窗                                          -->
+  <!-- ===================================================================== -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-cocoa-900/60 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-xl border border-cream-200 text-center space-y-4 fade-in">
+      <div class="w-12 h-12 rounded-2xl bg-warmorange-100 text-warmorange-600 flex items-center justify-center text-xl mx-auto">
+        <i class="fa-solid fa-rotate-left"></i>
+      </div>
+      <h3 class="text-lg font-bold text-cocoa-900">確定要重置打卡與金幣進度嗎？</h3>
+      <p class="text-sm text-cocoa-600">重置後 21 天印章、筆記、金幣與 8 月大遊戲日票券將會清空。</p>
+      <div class="flex justify-center gap-3 pt-1">
+        <button type="button" onclick="closeResetModal()" class="px-4 py-2.5 rounded-xl bg-cream-100 text-cocoa-700 text-sm font-bold">保留進度</button>
+        <button type="button" onclick="confirmResetTracker()" class="px-4 py-2.5 rounded-xl bg-warmorange-500 hover:bg-warmorange-600 text-white text-sm font-bold">確定重置</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    // Safe localStorage wrapper so restricted browsers never throw uncaught errors
+    const safeStorage = (() => {
+      const memoryFallback = {};
+      return {
+        getItem(key) {
+          try {
+            return window.localStorage.getItem(key);
+          } catch (err) {
+            return Object.prototype.hasOwnProperty.call(memoryFallback, key) ? memoryFallback[key] : null;
+          }
+        },
+        setItem(key, value) {
+          try {
+            window.localStorage.setItem(key, String(value));
+          } catch (err) {
+            memoryFallback[key] = String(value);
+          }
+        }
+      };
+    })();
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const palette = {
+        success: 'bg-sage-600 text-white border-sage-700',
+        warning: 'bg-warmorange-500 text-white border-warmorange-600',
+        info: 'bg-cocoa-800 text-white border-cocoa-900'
+      };
+      const el = document.createElement('div');
+      el.className = `px-4 py-3 rounded-2xl border shadow-lg text-xs sm:text-sm font-bold fade-in pointer-events-auto ${palette[type] || palette.info}`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(-6px)';
+        el.style.transition = 'all 0.2s ease';
+        setTimeout(() => el.remove(), 220);
+      }, 2800);
+    }
+
+    // =====================================================================
+    // 1. TAB SWITCHING ENGINE (5 TABS: overview, training, minigames, checkin, carnival)
+    // =====================================================================
+    const VALID_TABS = ['overview', 'training', 'minigames', 'checkin', 'carnival'];
+    let activeTab = 'overview';
+
+    function switchTab(tabName) {
+      const targetTab = VALID_TABS.includes(tabName) ? tabName : 'overview';
+      activeTab = targetTab;
+
+      // Explicitly show/hide all 5 tab panels
+      document.querySelectorAll('[data-tab-panel]').forEach(panel => {
+        const isTarget = panel.getAttribute('data-tab-panel') === targetTab;
+        if (isTarget) {
+          panel.classList.remove('hidden');
+          panel.classList.add('block');
+          panel.style.display = 'block';
+        } else {
+          panel.classList.add('hidden');
+          panel.classList.remove('block');
+          panel.style.display = 'none';
+        }
+      });
+
+      // Update active state on navigation buttons
+      document.querySelectorAll('.nav-tab-btn').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-tab') === targetTab;
+        if (isCurrent) {
+          btn.className = 'nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-candy-pink text-white shadow-xs';
+        } else {
+          btn.className = 'nav-tab-btn cute-btn shrink-0 px-3.5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 text-cocoa-700 bg-cream-100/70 hover:bg-cream-200/80';
+        }
+      });
+
+      // Scroll smoothly to top of main content area
+      const mainEl = document.getElementById('app-main');
+      const headerEl = document.getElementById('top-header');
+      if (mainEl) {
+        const offset = headerEl ? headerEl.offsetHeight + 12 : 72;
+        const y = Math.max(0, mainEl.getBoundingClientRect().top + window.scrollY - offset);
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+
+      // Redraw canvas when entering minigames/trace
+      if (targetTab === 'minigames' && typeof currentMiniGame !== 'undefined' && currentMiniGame === 'trace') {
+        requestAnimationFrame(() => resizeAndDrawTraceCanvas());
+      }
+    }
+
+    function bindTabNavigationEvents() {
+      document.querySelectorAll('.nav-tab-btn[data-tab]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          const tab = btn.getAttribute('data-tab');
+          switchTab(tab);
+        });
+      });
+
+      document.querySelectorAll('[data-goto-tab]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          const tab = btn.getAttribute('data-goto-tab');
+          switchTab(tab);
+        });
+      });
+    }
+
+    // =====================================================================
+    // 2. MARCH - AUGUST ROADMAP DATA (4 STAGES)
+    // =====================================================================
+    const marchAugustStages = [
+      {
+        tag: '3月・第1階段',
+        title: '啟動禮與百寶袋起步',
+        badgeClass: 'bg-candy-skysoft text-lagoon-600 border-candy-sky/50',
+        barClass: 'bg-lagoon-500',
+        summary: '派發家居訓練百寶袋、舉辦生活化工作坊及完成基線問卷。',
+        kpiLabel: '基線問卷完成率',
+        kpiVal: 85
+      },
+      {
+        tag: '4–5月・第2階段',
+        title: '微習慣打卡賺金幣',
+        badgeClass: 'bg-candy-mintsoft text-sage-700 border-candy-mint/50',
+        barClass: 'bg-sage-500',
+        summary: '展開 21 天打卡與生活訓練，每次打卡 +10 金幣儲起冒險本錢。',
+        kpiLabel: '家庭參與打卡率',
+        kpiVal: 70
+      },
+      {
+        tag: '6–7月・第3階段',
+        title: '同儕分享與親子創作',
+        badgeClass: 'bg-candy-lemonsoft text-warmorange-600 border-candy-lemon',
+        barClass: 'bg-warmorange-500',
+        summary: '家長分享實戰經驗、拍片或寫筆記獲老師點評及自創親子遊戲。',
+        kpiLabel: '親子紀錄提交率',
+        kpiVal: 60
+      },
+      {
+        tag: '8月・第4階段',
+        title: '總結檢討＋大遊戲日',
+        badgeClass: 'bg-candy-pinksoft text-cocoa-900 border-candy-pink/50',
+        barClass: 'bg-candy-pink',
+        summary: '舉辦「8月大遊戲日」金幣冒險樂園攤位嘉年華並檢討 3–8 月成果。',
+        kpiLabel: '8月大遊戲日參與率',
+        kpiVal: 85
+      }
+    ];
+
+    function renderOverviewTimeline() {
+      const grid = document.getElementById('overview-timeline-grid');
+      if (!grid) return;
+      grid.innerHTML = marchAugustStages.map(st => `
+        <div class="rounded-2xl bg-cream-50 border border-cream-200 p-4 flex flex-col justify-between space-y-3">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold border ${st.badgeClass} mb-2">${st.tag}</span>
+            <h3 class="font-bold text-cocoa-900 text-base mb-1">${st.title}</h3>
+            <p class="text-xs text-cocoa-700 leading-relaxed">${st.summary}</p>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs font-bold mb-1">
+              <span class="text-cocoa-700">${st.kpiLabel}</span>
+              <span class="text-sage-700">${st.kpiVal}%</span>
+            </div>
+            <div class="w-full h-2 bg-cream-200 rounded-full overflow-hidden">
+              <div class="h-full ${st.barClass} rounded-full" style="width:${st.kpiVal}%"></div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCopingItem(idx) {
+      const body = document.getElementById(`coping-body-${idx}`);
+      const icon = document.getElementById(`coping-icon-${idx}`);
+      if (!body) return;
+      const isHidden = body.classList.contains('hidden');
+      body.classList.toggle('hidden', !isHidden);
+      if (icon) {
+        icon.classList.toggle('rotate-180', isHidden);
+      }
+    }
+
+    // =====================================================================
+    // 3. K2 FIVE DOMAINS & 15 LIFE-BASED GAMES (WITH LOW / MED / HIGH)
+    // =====================================================================
+    const k2MilestonesData = {
+      writing: {
+        title: '寫字與前書寫（小肌肉控制）',
+        tag: 'K2 發展里程碑',
+        indicators: [
+          '發展較成熟的三指握筆姿勢，控制筆桿穩定度逐步提升。',
+          '能仿畫直線、橫線、斜線、交叉、圓形、正方形及簡單筆劃。',
+          '提升手指對掌捏力與雙手分工（一手按紙、一手操作）。'
+        ],
+        principle: 'K2 前書寫重視手指肌肉力量與手眼協調，多用衣夾、搓泥膠、撕紙及大筆劃描線，避免過早要求長時間寫細字。'
+      },
+      cognitive: {
+        title: '認知能力（數概念、分類與推理）',
+        tag: 'K2 發展里程碑',
+        indicators: [
+          '理解 1–10 數概念及一一對應點數，能比較「多／少」「長／短」。',
+          '能按雙重屬性分類（例如同時按「顏色＋形狀」或「用途」）。',
+          '能察覺簡單因果關係、完成拼圖或按線索解決日常小問題。'
+        ],
+        principle: '把數數與分類放進摺衫、擺碗筷及執拾玩具中，讓孩子在真實操作中理解抽象概念。'
+      },
+      social: {
+        title: '社交與情緒（輪候、合作與表達）',
+        tag: 'K2 發展里程碑',
+        indicators: [
+          '能在成人提示或視覺線索下進行輪流等待與分享。',
+          '能辨識常見情緒（開心、生氣、傷心、緊張）並用詞彙或行動求助。',
+          '在簡單遊戲中學習遵守規則及接受輸贏。'
+        ],
+        principle: '家長示範冷靜應對與輪候等待，當孩子表達情緒時先接納感受，再引導合適做法。'
+      },
+      language: {
+        title: '語言及溝通（句子結構與指令理解）',
+        tag: 'K2 發展里程碑',
+        indicators: [
+          '能理解並執行含 2 步或「先……然後……」的生活指令。',
+          '能用較完整句子描述經驗、講述簡單事件或回答「點解／邊度」問題。',
+          '在對話中學習輪流說話、保持話題相關。'
+        ],
+        principle: '在食飯、沖涼與出街時多做「平行描述」與開放式提問，給予 3–5 秒等待時間讓孩子組織語句。'
+      },
+      gross: {
+        title: '大肌肉與身體協調（平衡、跳躍與球類）',
+        tag: 'K2 發展里程碑',
+        indicators: [
+          '能雙腳向前跳躍、單腳站立數秒或沿直線行走保持平衡。',
+          '能雙手拋接大球、踢滾動中的球或鑽爬簡單障礙。',
+          '提升身體空間意識與動作計劃能力。'
+        ],
+        principle: '利用客廳地墊、紙膠紙或公園空間設計短時障礙關卡，讓孩子在安全環境放電與協調身體。'
+      }
+    };
+
+    function buildThreeDiffs(lowFocus, lowAction, lowQuote, medFocus, medAction, medQuote, highFocus, highAction, highQuote) {
+      return {
+        low: {
+          label: '低難度',
+          badge: '降階支架',
+          focus: lowFocus,
+          action: lowAction,
+          quote: lowQuote,
+          steps: [
+            { icon: 'fa-hand-holding-heart', title: '1. 示範與陪伴', desc: '家長先做一次示範，並用手勢或實物指一指提示。' },
+            { icon: 'fa-puzzle-piece', title: '2. 拆解一步', desc: lowAction },
+            { icon: 'fa-face-smile', title: '3. 即時讚賞', desc: '只要有嘗試或完成一半就大力鼓勵，建立信心。' }
+          ]
+        },
+        medium: {
+          label: '中難度',
+          badge: 'K2 標準',
+          focus: medFocus,
+          action: medAction,
+          quote: medQuote,
+          steps: [
+            { icon: 'fa-bullhorn', title: '1. 說明規則', desc: '用簡短清晰的語句說出生活任務玩法。' },
+            { icon: 'fa-play', title: '2. 親子互動', desc: medAction },
+            { icon: 'fa-coins', title: '3. 打卡儲幣', desc: '完成後一起打卡，賺取 +10 金幣留待 8 月大遊戲日！' }
+          ]
+        },
+        high: {
+          label: '高難度',
+          badge: '升階挑戰',
+          focus: highFocus,
+          action: highAction,
+          quote: highQuote,
+          steps: [
+            { icon: 'fa-bolt', title: '1. 提高要求', desc: '減少提示，加入額外條件或步驟。' },
+            { icon: 'fa-trophy', title: '2. 自主挑戰', desc: highAction },
+            { icon: 'fa-star', title: '3. 角色互換', desc: '請小朋友做小老師出題考家長，鞏固能力。' }
+          ]
+        }
+      };
+    }
+
+    const k2GamesData = [
+      {
+        id: 'w1',
+        domain: 'writing',
+        domainLabel: '寫字與前書寫',
+        routine: '食飯',
+        title: '食飯前「衣夾尋寶」',
+        materials: '彩色衣夾 4–6 個、小紙巾或棉花球',
+        k2Indicator: '提升三指捏力與手指對掌控制，為握筆寫字打好小肌肉基礎。',
+        goldenQuote: '「用手指公同食指夾實小鱷魚個咀，幫佢咬起呢粒棉花球！」',
+        difficulties: buildThreeDiffs(
+          '大衣夾＋鬆軟棉花',
+          '用較鬆軟嘅衣夾，家長先示範一次，小朋友夾起 2–3 粒放進碗仔即可。',
+          '「一齊夾一粒棉花入碗仔，夾到就赢喇！」',
+          '標準衣夾＋精準放入',
+          '用拇指與食指捏開衣夾夾起小紙團，放入指定小碗共 5 次。',
+          '「用手指公同食指夾實小鱷魚個咀，幫佢咬起呢粒紙團！」',
+          '多步條件＋角色互換',
+          '按指定顏色順序夾起 6 粒並放入不同碗仔，完成後由小朋友出題考家長。',
+          '「先夾紅色再夾黃色，跟住輪到你出題考爸爸媽媽啦！」'
+        )
+      },
+      {
+        id: 'w2',
+        domain: 'writing',
+        domainLabel: '寫字與前書寫',
+        routine: '沖涼',
+        title: '沖涼「玻璃霧氣畫畫」',
+        materials: '浴室鏡面或瓷磚霧氣、手指或海綿',
+        k2Indicator: '在無筆桿壓力下練習直線、圓圈與交叉運筆方向。',
+        goldenQuote: '「浴室起霧喇！我哋喺度畫一條直路同一個大圓圈。」',
+        difficulties: buildThreeDiffs(
+          '自由塗鴉＋大動作',
+          '先用整隻手掌或粗海綿隨意抹出痕跡，感受觸感與動作。',
+          '「用大海綿畫一畫，睇下霧氣變咗咩樣？」',
+          '仿畫直線與圓形',
+          '家長先畫出直線、波浪或圓形，小朋友用食指跟住描畫或仿畫。',
+          '「由上面畫落嚟變條直路，再畫一個圓圈變太陽！」',
+          '組合圖形＋方向控制',
+          '仿畫交叉「✕」、正方形及簡單筆劃，並說出由邊度開始畫。',
+          '「試下畫一個交叉同正方形，講畀我聽你由邊度起筆？」'
+        )
+      },
+      {
+        id: 'w3',
+        domain: 'writing',
+        domainLabel: '寫字與前書寫',
+        routine: '換衫/摺衫',
+        title: '摺衫前「搓搓捏捏小麵糰」',
+        materials: '襪仔或小毛巾 2–3 條',
+        k2Indicator: '訓練雙手協調、手指屈伸與捏握力量。',
+        goldenQuote: '「將襪仔搓成細細粒小湯圓，再整齊排好隊。」',
+        difficulties: buildThreeDiffs(
+          '雙手搓揉＋放籃',
+          '雙手一起搓揉襪仔或毛巾，放進洗衣籃或小盆即可。',
+          '「雙手一齊搓一搓，放落個籃度就得喇！」',
+          '捲摺＋捏緊收口',
+          '把襪仔由腳尖捲成小卷，再用手指捏緊邊緣放入抽屜。',
+          '「慢慢捲實佢，用手指捏實個邊，唔好散開！」',
+          '精準對齊＋配對摺疊',
+          '把毛巾對摺再對摺，角對角整齊放好，並配對成對襪仔。',
+          '「睇下邊兩隻角可以對齊，摺得最整齊就係小摺衫大師！」'
+        )
+      },
+      {
+        id: 'c1',
+        domain: 'cognitive',
+        domainLabel: '認知能力',
+        routine: '換衫/摺衫',
+        title: '摺衫「配對分類員」',
+        materials: '不同顏色／花紋的襪仔或衫仔',
+        k2Indicator: '發展顏色、花紋及大小分類與配對能力。',
+        goldenQuote: '「搵返同色或者一樣花紋嘅襪仔做朋友！」',
+        difficulties: buildThreeDiffs(
+          '單一顏色配對',
+          '只挑 2 種明顯顏色（如紅、黃），找出顏色一樣嘅兩隻。',
+          '「搵返同係紅色嘅襪仔做朋友啦！」',
+          '顏色＋花紋雙重配對',
+          '從 6–8 隻襪仔中找出顏色與條紋／波點相配嘅一對。',
+          '「呢隻有條紋同藍色，邊一隻同佢一樣樣？」',
+          '三組分類＋講出理由',
+          '按「顏色／大小／用途」把衣物分入 3 個位置，並說出分類原因。',
+          '「你點樣分呢幾件衫？講畀我聽點解放埋一齊？」'
+        )
+      },
+      {
+        id: 'c2',
+        domain: 'cognitive',
+        domainLabel: '認知能力',
+        routine: '食飯',
+        title: '開飯「小管家點數」',
+        materials: '碗、匙羹、筷子或小食物',
+        k2Indicator: '建立 1–10 數概念、一一對應點數及「多／少」比較。',
+        goldenQuote: '「枱面有幾多個人食飯？要拎幾多隻匙羹？」',
+        difficulties: buildThreeDiffs(
+          '1–3 物件點數',
+          '逐一點數 1 至 3 隻匙羹，每點一下輕觸一件。',
+          '「一、二、三，啱啱好有三隻匙羹！」',
+          '一一對應＋數量比較',
+          '數出家庭人數並配對碗筷，再比較「碗多定匙羹多」。',
+          '「我哋有 4 個人，睇下夠唔夠 4 隻碗？邊樣多啲？」',
+          '加減變化＋找多或少',
+          '先擺好數量，再加減 1–2 件，請小朋友說出「依家有幾多」及「相差幾多」。',
+          '「原本有 5 粒提子，食咗 2 粒，依家仲有幾多粒？」'
+        )
+      },
+      {
+        id: 'c3',
+        domain: 'cognitive',
+        domainLabel: '認知能力',
+        routine: '出街/購物',
+        title: '超市「線索小偵探」',
+        materials: '超市貨架或日常用品',
+        k2Indicator: '練習按雙重特徵搜尋目標及理解簡單因果／用途。',
+        goldenQuote: '「幫我搵一樣『紅色』又係『圓碌碌』嘅生果或食物！」',
+        difficulties: buildThreeDiffs(
+          '單一特徵搜尋',
+          '只給 1 個線索（例如「搵綠色嘅蔬菜」），在 2–3 樣物品中挑選。',
+          '「幫手搵一樣綠色嘅嘢喺度！」',
+          '雙重屬性搜尋',
+          '給出 2 個條件（例如「紅色＋圓形」或「飲得嘅紙包」），找出符合者。',
+          '「搵一樣又係紅色又係圓碌碌嘅嘢！」',
+          '三線索推理＋用途說明',
+          '給出 3 個線索（顏色、形狀／大小、用途）讓小朋友猜或搵出物品。',
+          '「呢樣嘢細細粒、綠色、可以食，估下係咩？」'
+        )
+      },
+      {
+        id: 's1',
+        domain: 'social',
+        domainLabel: '社交與情緒',
+        routine: '客廳/睡前',
+        title: '睡前「情緒天氣報告」',
+        materials: '睡前時光、表情或天氣比喻',
+        k2Indicator: '辨識個人情緒狀態並學習用語言表達感受。',
+        goldenQuote: '「今日你心入面嘅天氣係晴天、多雲定落雨呀？」',
+        difficulties: buildThreeDiffs(
+          '二選一情緒辨認',
+          '提供「開心」或「唔開心」兩個選項，讓小朋友點選今日感受。',
+          '「今日玩完覺得開心定唔開心呀？」',
+          '四種情緒天氣＋原因',
+          '用晴天／多雲／落雨／雷電形容今日情緒，並說出 1 件發生嘅事。',
+          '「今日心入面係咩天氣？點解會有呢種天氣？」',
+          '情緒＋安撫方法配對',
+          '說出今日情緒、觸發原因，並挑出 1 個令自己舒服返嘅方法。',
+          '「如果今日有啲唔開心，你會用咩方法令自己好返啲？」'
+        )
+      },
+      {
+        id: 's2',
+        domain: 'social',
+        domainLabel: '社交與情緒',
+        routine: '客廳/睡前',
+        title: '桌面遊戲「輪流小挑戰」',
+        materials: '積木、拼圖或簡單卡牌',
+        k2Indicator: '練習輪流等待、遵守規則及接納輸贏。',
+        goldenQuote: '「依家係你嘅回合，跟住到我，我哋一齊等一等！」',
+        difficulties: buildThreeDiffs(
+          '短等待＋家長配合',
+          '只玩 3–4 個短回合，每次等待約 2–3 秒，家長多稱讚等待表現。',
+          '「你放一塊積木，跟住到我放一塊，好快就到你喇！」',
+          '輪流規則＋輸贏接納',
+          '輪流完成動作，若疊倒或未中目標，一起笑住說「下次再試」。',
+          '「跌咗都唔緊要，我哋一齊再砌過，最緊要開心一齊玩！」',
+          '自主主持規則＋鼓勵他人',
+          '讓小朋友擔任小主持提醒輪流次序，並讚賞同伴表現。',
+          '「你可以做小裁判，提醒邊個輪到邊個，仲可以幫人打氣！」'
+        )
+      },
+      {
+        id: 's3',
+        domain: 'social',
+        domainLabel: '社交與情緒',
+        routine: '出街/購物',
+        title: '排隊付款「禮貌小幫手」',
+        materials: '付款櫃檯或升降機排隊情境',
+        k2Indicator: '在真實社交場合學習排隊等候、保持適當距離與禮貌打招呼。',
+        goldenQuote: '「排喺黃線後面等一等，畀錢時可以講聲唔該！」',
+        difficulties: buildThreeDiffs(
+          '跟隨站位＋簡單問好',
+          '牽住家長手站在排隊位置，到櫃檯時揮手或講「早晨／唔該」。',
+          '「企喺呢度等一等，見到叔叔阿姨可以講聲唔該！」',
+          '遵守隊伍＋主動道謝',
+          '安靜排隊等候，輪到時說出禮貌用語並接過單據或物品。',
+          '「輪到我哋喇，記得講聲唔該同多謝呀！」',
+          '應對突發等候＋禮貌表達',
+          '若前面人多需等候較久，能冷靜等待並向家人表達需要。',
+          '「前面仲有幾個人要等一陣，我哋可以數下數或者深呼吸等一等。」'
+        )
+      },
+      {
+        id: 'l1',
+        domain: 'language',
+        domainLabel: '語言及溝通',
+        routine: '沖涼',
+        title: '沖涼/換衫「步驟小導演」',
+        materials: '毛巾、衫褲、拖鞋',
+        k2Indicator: '理解及執行 2 步「先……然後……」指令，並學習順序表達。',
+        goldenQuote: '「小導演，先拎毛巾抹乾手，然後著返對拖鞋！」',
+        difficulties: buildThreeDiffs(
+          '單步清晰指令',
+          '每次只給 1 個簡單指令（例如「拎起條毛巾」），完成後再給下一個。',
+          '「先幫我拎起毛巾交畀我，好叻！」',
+          '2 步「先……然後……」指令',
+          '給出兩步指令（例如「先抹乾腳，然後著衫」），請小朋友按次序完成。',
+          '「聽清楚喎：先抹乾腳，然後著衫，你做得到！」',
+          '3 步指令＋覆述步驟',
+          '給出三步指令，先請小朋友複述一次再執行，或反過來指示家長。',
+          '「試下講一次頭先聽咗邊幾步，跟住做畀我睇！」'
+        )
+      },
+      {
+        id: 'l2',
+        domain: 'language',
+        domainLabel: '語言及溝通',
+        routine: '食飯',
+        title: '晚餐「新聞報導員」',
+        materials: '晚餐時光、日常趣事',
+        k2Indicator: '練習用完整句子描述事件、回答「咩事／點解」及輪流對話。',
+        goldenQuote: '「今日有咩開心新聞想同大家報導？」',
+        difficulties: buildThreeDiffs(
+          '起句提示＋詞彙補充',
+          '家長說出半句（例如「今日我喺學校玩咗……」），小朋友補出關鍵詞。',
+          '「今日你喺學校玩咗……（等小朋友說出活動名稱）」',
+          '完整句子描述＋簡單問答',
+          '鼓勵用較完整句子說出今日 1 件印象深刻的事，並回答簡單提問。',
+          '「講多啲畀我聽，當時發生咗咩事？你覺得點？」',
+          '連貫故事＋提問互動',
+          '按「開始 → 經過 → 結果」講述一件小事，並向家人提問。',
+          '「做小記者訪問下爸爸媽媽今日發生咗咩事啦！」'
+        )
+      },
+      {
+        id: 'l3',
+        domain: 'language',
+        domainLabel: '語言及溝通',
+        routine: '出街/購物',
+        title: '途中「觀察小解說」',
+        materials: '街道、巴士、公園景物',
+        k2Indicator: '擴充生活詞彙、描述事物特徵與空間位置。',
+        goldenQuote: '「睇下前面有咩車？佢係咩顏色、行得好快定好慢？」',
+        difficulties: buildThreeDiffs(
+          '指認命名物品',
+          '看到熟悉事物時，請小朋友指出並說出名稱（例如「巴士」、「樹」）。',
+          '「睇下嗰架係咩車呀？指畀我睇！」',
+          '特徵＋位置描述',
+          '描述物品嘅顏色、大小或位置（例如「大架黃色巴士喺前面」）。',
+          '「呢架車有咩顏色？佢喺邊個位置？」',
+          '比較異同＋想像創作',
+          '比較兩樣事物嘅相同或不同之處，或編一個有趣小句子。',
+          '「呢架巴士同頭先嗰架有咩唔同？如果佢識飛會去邊度？」'
+        )
+      },
+      {
+        id: 'g1',
+        domain: 'gross',
+        domainLabel: '大肌肉與協調',
+        routine: '客廳/睡前',
+        title: '客廳「地板膠紙平衡木」',
+        materials: '紙膠紙或地墊線條',
+        k2Indicator: '提升動態平衡、身體控制與空間定向能力。',
+        goldenQuote: '「行過呢條小橋唔好跌落河，雙手張開平衡啲！」',
+        difficulties: buildThreeDiffs(
+          '寬線慢行＋扶手支援',
+          '貼出較寬嘅路線，必要時牽手或扶牆慢慢行過去。',
+          '「張開雙手慢慢行，一步一步過小橋！」',
+          '獨立走線＋轉彎',
+          '不扶物走過直線或微彎路線，保持身體平衡不踩出界。',
+          '「專心望住前面，穩穩陣陣行過呢條平衡線！」',
+          '單腳停頓／踮腳走線',
+          '行到中途單腳企穩數 3 秒或踮起腳尖走完全程。',
+          '「去到中間企定單腳數一、二、三，再繼續行！」'
+        )
+      },
+      {
+        id: 'g2',
+        domain: 'gross',
+        domainLabel: '大肌肉與協調',
+        routine: '客廳/睡前',
+        title: '廊道「氣球排球賽」',
+        materials: '氣球或輕軟海綿波',
+        k2Indicator: '訓練手眼協調、視覺追視及上下肢協調控制。',
+        goldenQuote: '「輕輕拍起個氣球，唔好畀佢跌落地！」',
+        difficulties: buildThreeDiffs(
+          '雙手拍接＋近距離',
+          '在近距離內用雙手輕拍氣球，家長可幫忙接住再傳回。',
+          '「用雙手輕輕拍返畀我，慢慢嚟唔使急！」',
+          '連續拍擊＋控制力度',
+          '嘗試連續拍擊氣球 3–5 下不落地，留意力度不要太大力。',
+          '「試下輕力啲，等氣球慢慢飄上去，數下拍到幾多下！」',
+          '左右手交替／指定部位拍球',
+          '用右手或左手拍球，或挑戰拍 8 下以上不落地。',
+          '「挑戰一下，用一隻手拍氣球可以維持幾多秒？」'
+        )
+      },
+      {
+        id: 'g3',
+        domain: 'gross',
+        domainLabel: '大肌肉與協調',
+        routine: '出街/購物',
+        title: '公園「動物跳躍大冒險」',
+        materials: '公園空地或安全草地',
+        k2Indicator: '強化下肢肌力、雙腳跳躍協調與動作模仿。',
+        goldenQuote: '「一齊變身小青蛙跳一跳，再變小兔仔向前跳！」',
+        difficulties: buildThreeDiffs(
+          '原地／短距小跳',
+          '雙腳一齊作小幅度跳躍，每次跳 2–3 下即可休息。',
+          '「變身小青蛙，一齊跳兩下先！」',
+          '連續向前跳＋模仿動物',
+          '模仿青蛙、袋鼠或企鵝走路／跳躍方式向前移動一段距離。',
+          '「袋鼠跳得遠唔遠？一齊跳去前面棵樹嗰度！」',
+          '組合跳躍＋障礙閃避',
+          '結合「跳躍＋轉身／停步」完成小關卡，並自創一種動物動作。',
+          '「跳過呢個位再轉個圈，你仲諗到咩動物動作？」'
+        )
+      }
+    ];
+
+    let activeMilestoneKey = 'writing';
+    let filterDomain = 'ALL';
+    let filterRoutine = 'ALL';
+    let cardDifficulties = {};
+    let activeDemoGame = null;
+    let activeModalDifficulty = 'medium';
+    let stepAnimInterval = null;
+
+    function getGameDifficultyKey(gameId) {
+      return cardDifficulties[gameId] || 'medium';
+    }
+
+    function selectK2Milestone(key) {
+      activeMilestoneKey = key;
+      document.querySelectorAll('.m-tab-btn').forEach(btn => {
+        const isSel = btn.getAttribute('data-m') === key;
+        btn.className = isSel
+          ? 'm-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-sage-600 text-white shadow-2xs'
+          : 'm-tab-btn cute-btn shrink-0 px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200';
+      });
+      renderK2MilestonePanel();
+    }
+
+    function renderK2MilestonePanel() {
+      const panel = document.getElementById('k2-milestone-panel');
+      const data = k2MilestonesData[activeMilestoneKey];
+      if (!panel || !data) return;
+
+      panel.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 fade-in">
+          <div class="lg:col-span-2 space-y-2.5">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h4 class="text-base sm:text-lg font-bold text-cocoa-900">${data.title}</h4>
+              <span class="px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-700 text-xs font-bold">${data.tag}</span>
+            </div>
+            <ul class="space-y-2">
+              ${data.indicators.map(ind => `
+                <li class="flex items-start gap-2 text-xs sm:text-sm text-cocoa-800 leading-relaxed">
+                  <i class="fa-solid fa-circle-check text-sage-600 mt-1 shrink-0"></i>
+                  <span>${ind}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          <div class="rounded-2xl bg-candy-peachsoft/70 border border-warmorange-200 p-4 flex flex-col justify-between">
+            <div>
+              <div class="text-xs font-bold text-warmorange-600 mb-1">💡 IEP 與日常引導原則</div>
+              <p class="text-xs sm:text-sm text-cocoa-800 leading-relaxed">${data.principle}</p>
+            </div>
+            <button type="button" onclick="setLibFilter('domain', '${activeMilestoneKey}')" class="mt-3 w-full py-2 rounded-xl bg-white hover:bg-warmorange-100 text-warmorange-600 border border-warmorange-200 text-xs font-bold">
+              篩選此範疇 3 個微任務 ↓
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function setLibFilter(type, val) {
+      if (type === 'domain') {
+        filterDomain = val;
+        document.querySelectorAll('.lib-dom-btn').forEach(btn => {
+          const active = btn.getAttribute('data-dom') === val;
+          btn.className = active
+            ? 'lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-sage-600 text-white'
+            : 'lib-dom-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200';
+        });
+      } else {
+        filterRoutine = val;
+        document.querySelectorAll('.lib-rou-btn').forEach(btn => {
+          const active = btn.getAttribute('data-rou') === val;
+          btn.className = active
+            ? 'lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-warmorange-500 text-white'
+            : 'lib-rou-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200';
+        });
+      }
+      renderK2GamesGrid();
+    }
+
+    function resetLibFilters() {
+      setLibFilter('domain', 'ALL');
+      setLibFilter('routine', 'ALL');
+      applyBatchDifficulty('medium');
+    }
+
+    function applyBatchDifficulty(diffKey) {
+      k2GamesData.forEach(g => {
+        cardDifficulties[g.id] = diffKey;
+      });
+      document.querySelectorAll('.lib-diff-batch-btn').forEach(btn => {
+        const active = btn.getAttribute('data-batch') === diffKey;
+        btn.className = active
+          ? 'lib-diff-batch-btn cute-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white'
+          : 'lib-diff-batch-btn cute-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200';
+      });
+      renderK2GamesGrid();
+    }
+
+    function setCardDifficulty(gameId, diffKey) {
+      cardDifficulties[gameId] = diffKey;
+      renderK2GamesGrid();
+    }
+
+    function renderK2GamesGrid() {
+      const grid = document.getElementById('k2-lib-grid');
+      const countEl = document.getElementById('k2-lib-count');
+      if (!grid) return;
+
+      const filtered = k2GamesData.filter(g => {
+        const matchD = filterDomain === 'ALL' || g.domain === filterDomain;
+        const matchR = filterRoutine === 'ALL' || g.routine === filterRoutine;
+        return matchD && matchR;
+      });
+
+      if (countEl) countEl.textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full cute-card bg-white p-10 text-center border border-cream-200 space-y-3">
+            <p class="font-bold text-cocoa-900">暫無完全符合此「範疇 + 情境」的微任務</p>
+            <button type="button" onclick="resetLibFilters()" class="cute-btn px-4 py-2 rounded-xl bg-sage-600 text-white text-sm font-bold">顯示全部 15 個微任務</button>
+          </div>
+        `;
+        return;
+      }
+
+      const diffStyles = {
+        low: { active: 'bg-sage-600 text-white', box: 'bg-sage-50/80 border-sage-200', title: 'text-sage-700' },
+        medium: { active: 'bg-lagoon-600 text-white', box: 'bg-lagoon-50/70 border-lagoon-200', title: 'text-lagoon-700' },
+        high: { active: 'bg-warmorange-500 text-white', box: 'bg-warmorange-50/80 border-warmorange-200', title: 'text-warmorange-600' }
+      };
+
+      grid.innerHTML = filtered.map(g => {
+        const diffKey = getGameDifficultyKey(g.id);
+        const dObj = g.difficulties[diffKey] || g.difficulties.medium;
+        const st = diffStyles[diffKey];
+
+        return `
+          <div class="cute-card bg-white p-5 border border-cream-200 flex flex-col justify-between fade-in">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-candy-mintsoft text-sage-700">${g.domainLabel}</span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-candy-lemonsoft text-cocoa-800">${g.routine}</span>
+              </div>
+              <h4 class="text-lg font-bold text-cocoa-900 mb-1">${g.title}</h4>
+              <p class="text-xs text-cocoa-600 mb-3"><strong class="text-cocoa-800">物品：</strong>${g.materials}</p>
+
+              <!-- 3-Level Difficulty Switcher -->
+              <div class="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-cream-100 mb-3">
+                <button type="button" onclick="setCardDifficulty('${g.id}', 'low')" class="py-1.5 px-2 rounded-xl text-xs font-bold transition-all ${diffKey === 'low' ? diffStyles.low.active : 'text-cocoa-700 hover:bg-white/70'}">低難度</button>
+                <button type="button" onclick="setCardDifficulty('${g.id}', 'medium')" class="py-1.5 px-2 rounded-xl text-xs font-bold transition-all ${diffKey === 'medium' ? diffStyles.medium.active : 'text-cocoa-700 hover:bg-white/70'}">中難度</button>
+                <button type="button" onclick="setCardDifficulty('${g.id}', 'high')" class="py-1.5 px-2 rounded-xl text-xs font-bold transition-all ${diffKey === 'high' ? diffStyles.high.active : 'text-cocoa-700 hover:bg-white/70'}">高難度</button>
+              </div>
+
+              <div class="p-3.5 rounded-2xl border ${st.box} text-xs text-cocoa-800 leading-relaxed mb-4 space-y-1">
+                <div class="font-bold ${st.title}">${dObj.label}（${dObj.badge}）・${dObj.focus}</div>
+                <p class="text-cocoa-700">${dObj.action}</p>
+              </div>
+            </div>
+
+            <button type="button" onclick="openDemoModal('${g.id}')" class="cute-btn w-full py-2.5 rounded-2xl bg-sage-50 hover:bg-sage-600 text-sage-700 hover:text-white border border-sage-200 font-bold text-sm flex items-center justify-center gap-2">
+              <i class="fa-solid fa-circle-play"></i>
+              <span>查看示範與打卡（${dObj.label}）</span>
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openDemoModal(gameId) {
+      const game = k2GamesData.find(x => x.id === gameId);
+      if (!game) return;
+      activeDemoGame = game;
+      activeModalDifficulty = getGameDifficultyKey(game.id);
+
+      document.getElementById('dm-domain-badge').textContent = game.domainLabel;
+      document.getElementById('dm-routine-badge').textContent = `情境：${game.routine}`;
+      document.getElementById('dm-title').textContent = game.title;
+      document.getElementById('dm-materials').textContent = game.materials;
+
+      syncModalDifficultyUI();
+
+      const modal = document.getElementById('demo-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function selectModalDifficulty(diffKey) {
+      activeModalDifficulty = diffKey;
+      if (activeDemoGame) {
+        cardDifficulties[activeDemoGame.id] = diffKey;
+        renderK2GamesGrid();
+      }
+      clearInterval(stepAnimInterval);
+      syncModalDifficultyUI();
+    }
+
+    function syncModalDifficultyUI() {
+      if (!activeDemoGame) return;
+      const dObj = activeDemoGame.difficulties[activeModalDifficulty] || activeDemoGame.difficulties.medium;
+      const activeCls = {
+        low: 'bg-sage-600 text-white border-sage-600',
+        medium: 'bg-lagoon-600 text-white border-lagoon-600',
+        high: 'bg-warmorange-500 text-white border-warmorange-500'
+      };
+
+      ['low', 'medium', 'high'].forEach(k => {
+        const btn = document.getElementById(`dm-btn-${k}`);
+        if (!btn) return;
+        btn.className = k === activeModalDifficulty
+          ? `py-2 px-3 rounded-xl text-xs font-bold border transition-all ${activeCls[k]}`
+          : 'py-2 px-3 rounded-xl text-xs font-bold border transition-all bg-white text-cocoa-700 border-cream-200 hover:bg-cream-100';
+      });
+
+      document.getElementById('dm-diff-tag').textContent = `${dObj.label}・${dObj.badge}`;
+      document.getElementById('dm-diff-summary').innerHTML = `<strong>${dObj.focus}：</strong>${dObj.action}`;
+      document.getElementById('dm-k2-indicator').textContent = `${activeDemoGame.k2Indicator}（${dObj.label}焦點：${dObj.focus}）`;
+      document.getElementById('dm-golden-quote').textContent = dObj.quote || activeDemoGame.goldenQuote;
+      renderDemoSteps(0);
+    }
+
+    function renderDemoSteps(highlightIdx = -1) {
+      if (!activeDemoGame) return;
+      const dObj = activeDemoGame.difficulties[activeModalDifficulty] || activeDemoGame.difficulties.medium;
+      const container = document.getElementById('dm-steps-visual');
+      container.innerHTML = dObj.steps.map((st, idx) => `
+        <div class="rounded-xl p-3.5 transition-all ${idx === highlightIdx ? 'bg-warmorange-500/30 border-2 border-warmorange-400' : 'bg-white/10 border border-white/15'}">
+          <div class="w-8 h-8 rounded-lg bg-warmorange-500 text-white flex items-center justify-center text-sm mb-2">
+            <i class="fa-solid ${st.icon}"></i>
+          </div>
+          <div class="font-bold text-xs text-warmorange-200 mb-1">${st.title}</div>
+          <p class="text-xs text-cream-100 leading-relaxed">${st.desc}</p>
+        </div>
+      `).join('');
+    }
+
+    function playStepAnimation() {
+      clearInterval(stepAnimInterval);
+      let s = 0;
+      renderDemoSteps(0);
+      stepAnimInterval = setInterval(() => {
+        s++;
+        if (s >= 3) {
+          clearInterval(stepAnimInterval);
+          renderDemoSteps(-1);
+        } else {
+          renderDemoSteps(s);
+        }
+      }, 1000);
+    }
+
+    function closeDemoModal() {
+      clearInterval(stepAnimInterval);
+      const modal = document.getElementById('demo-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function completeAndStampFromDemo() {
+      if (!activeDemoGame) return;
+      const game = activeDemoGame;
+      const dObj = game.difficulties[activeModalDifficulty] || game.difficulties.medium;
+      closeDemoModal();
+
+      let targetDay = null;
+      for (let d = 1; d <= 21; d++) {
+        if (!stampsData[d]) {
+          targetDay = d;
+          break;
+        }
+      }
+
+      if (!targetDay) {
+        earnCoins(COINS_PER_CHECKIN, `額外完成「${game.title}」`);
+        switchTab('checkin');
+        showToast(`21 天已全勤！再送您 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+        return;
+      }
+
+      const todayStr = new Date().toLocaleDateString('zh-HK', { month: 'short', day: 'numeric' });
+      stampsData[targetDay] = {
+        domain: game.domainLabel,
+        difficultyLabel: dObj.label,
+        note: `完成「${game.title}」【${dObj.label}】（${game.routine}），表現投入！`,
+        date: todayStr
+      };
+      saveStampsState();
+      earnCoins(COINS_PER_CHECKIN, `Day ${targetDay} 完成「${game.title}」`);
+      renderTracker();
+      switchTab('checkin');
+      checkMilestoneToast(Object.keys(stampsData).length, targetDay);
+    }
+
+    // =====================================================================
+    // 4. 4 K2 MINI-GAMES (2-STEP, DUAL-SORT, EMOTION WEATHER, TRACING)
+    // =====================================================================
+    let currentMiniGame = 'seq2';
+    let miniGameDifficulty = 'medium';
+
+    const seq2SceneCatalog = [
+      { id: 'apple', label: '紅蘋果', icon: 'fa-apple-whole', color: 'bg-candy-peachsoft/70 border-warmorange-200 text-warmorange-600' },
+      { id: 'block', label: '黃積木', icon: 'fa-cube', color: 'bg-candy-lemonsoft border-candy-lemon text-cocoa-900' },
+      { id: 'bottle', label: '藍水壺', icon: 'fa-bottle-water', color: 'bg-candy-skysoft border-candy-sky text-lagoon-600' },
+      { id: 'bag', label: '綠書包', icon: 'fa-bag-shopping', color: 'bg-candy-mintsoft border-candy-mint text-sage-700' },
+      { id: 'table-side', label: '餐桌旁', icon: 'fa-chair', color: 'bg-cream-50 border-cream-200 text-cocoa-800' },
+      { id: 'under-chair', label: '椅子下', icon: 'fa-arrow-down', color: 'bg-cream-50 border-cream-200 text-cocoa-800' },
+      { id: 'in-cabinet', label: '櫃子內', icon: 'fa-box-open', color: 'bg-candy-lavendersoft border-candy-lavender text-cocoa-900' },
+      { id: 'sofa-edge', label: '梳化邊', icon: 'fa-couch', color: 'bg-candy-pinksoft/70 border-candy-pink/40 text-cocoa-900' }
+    ];
+    let seq2Queue = [];
+    let seq2StepIndex = 0;
+    let seq2Score = 0;
+
+    const sort2Colors = [
+      { key: 'red', label: '紅色', hex: '#E05A47', bg: 'bg-red-50/80 border-red-200' },
+      { key: 'yellow', label: '黃色', hex: '#E89B2D', bg: 'bg-amber-50/80 border-amber-200' },
+      { key: 'blue', label: '藍色', hex: '#3B8EA5', bg: 'bg-sky-50/80 border-sky-200' },
+      { key: 'green', label: '綠色', hex: '#3D8B6E', bg: 'bg-emerald-50/80 border-emerald-200' }
+    ];
+    const sort2Shapes = [
+      { key: 'circle', label: '圓形', svg: '<circle cx="24" cy="24" r="16" />' },
+      { key: 'square', label: '正方形', svg: '<rect x="10" y="10" width="28" height="28" rx="4" />' },
+      { key: 'triangle', label: '三角形', svg: '<polygon points="24,8 39,36 9,36" />' },
+      { key: 'star', label: '星星', svg: '<polygon points="24,6 29,17 41,18 32,26 35,38 24,32 13,38 16,26 7,18 19,17" />' }
+    ];
+    let sort2Rule = null;
+    let sort2Items = [];
+    let sort2SelectedIds = new Set();
+    let sort2Score = 0;
+
+    const emotionScenarios = [
+      {
+        title: '排隊時被人插隊',
+        desc: '喺公園排隊玩滑梯，前面突然有人插隊打尖，你原本排喺前面。',
+        correctWeather: 'angry',
+        lowHint: '遇到唔公平被插隊，心入面通常會覺得有啲「烏雲生氣」。',
+        responses: [
+          { text: '「唔可以插隊，我排喺呢度先。」（冷靜表達）', best: true },
+          { text: '大聲推開人哋再坐喺地下喊', best: false },
+          { text: '深呼吸一下，請老師或家長幫手講道理', best: true }
+        ]
+      },
+      {
+        title: '辛苦砌好嘅積木倒塌',
+        desc: '花咗 10 分鐘砌高嘅積木塔，唔小心掂跌咗成座散晒。',
+        correctWeather: 'sad',
+        lowHint: '心血跌散咗，會覺得好可惜、有啲「下雨傷心」。',
+        responses: [
+          { text: '「好可惜跌咗，等我抖一陣再砌過！」', best: true },
+          { text: '掉晒其餘積木唔玩喇', best: false },
+          { text: '「媽媽，我跌咗積木好唔開心，可唔可以陪我？」', best: true }
+        ]
+      },
+      {
+        title: '準備去公園玩',
+        desc: '聽朝食完早餐就可以去公園放電，仲可以帶最鍾意嘅波波。',
+        correctWeather: 'happy',
+        lowHint: '好期待又開心，就好似出咗「晴天開心」一樣！',
+        responses: [
+          { text: '「耶！我好期待去公園玩，我會幫手執好嘢先！」', best: true },
+          { text: '即刻衝出門口唔理人', best: false },
+          { text: '笑住同家人分享想玩邊款遊戲', best: true }
+        ]
+      },
+      {
+        title: '第一次嘗試新遊戲',
+        desc: '準備第一次試玩新遊戲，驚自己做得唔夠好，個心卜卜跳。',
+        correctWeather: 'nervous',
+        lowHint: '面對新事物又驚又緊張，就好似「雷電緊張」咁有啲心跳加快。',
+        responses: [
+          { text: '「我有啲緊張，可唔可以請爸爸媽媽先示範一次？」', best: true },
+          { text: '縮埋一角完全唔敢試', best: false },
+          { text: '「我試下先，唔識都可以問人！」', best: true }
+        ]
+      }
+    ];
+    const emotionWeathers = [
+      { key: 'happy', label: '晴天開心', emoji: '☀️', tone: 'bg-candy-lemonsoft border-candy-lemon text-cocoa-900' },
+      { key: 'angry', label: '烏雲生氣', emoji: '☁️', tone: 'bg-cream-200 border-cocoa-600/40 text-cocoa-900' },
+      { key: 'sad', label: '下雨傷心', emoji: '🌧️', tone: 'bg-candy-skysoft border-candy-sky text-cocoa-900' },
+      { key: 'nervous', label: '雷電緊張', emoji: '⚡', tone: 'bg-candy-peachsoft border-warmorange-300 text-cocoa-900' }
+    ];
+    let emotionIndex = 0;
+    let emotionPickedWeather = null;
+    let emotionPickedResponseIdx = null;
+    let emotionScore = 0;
+
+    let tracePattern = 'straight';
+    let traceColor = '#278A6F';
+    let traceSize = 9;
+    let traceDrawing = false;
+    let traceStrokes = [];
+    let currentTraceStroke = [];
+
+    function selectMiniGame(gameKey) {
+      currentMiniGame = gameKey;
+      document.querySelectorAll('.mg-select-btn').forEach(btn => {
+        const active = btn.getAttribute('data-mg') === gameKey;
+        btn.className = active
+          ? 'mg-select-btn cute-btn p-4 rounded-3xl border-2 border-lagoon-500 bg-candy-skysoft/60 text-left transition-all shadow-2xs'
+          : 'mg-select-btn cute-btn p-4 rounded-3xl border-2 border-cream-200 bg-white text-left transition-all';
+      });
+
+      document.querySelectorAll('.mg-panel').forEach(p => {
+        p.classList.add('hidden');
+        p.style.display = 'none';
+      });
+      const panel = document.getElementById(`mg-panel-${gameKey}`);
+      if (panel) {
+        panel.classList.remove('hidden');
+        panel.style.display = 'block';
+      }
+
+      if (gameKey === 'trace') {
+        requestAnimationFrame(() => resizeAndDrawTraceCanvas());
+      }
+    }
+
+    function setMiniGameDifficulty(diffKey) {
+      miniGameDifficulty = diffKey;
+      document.querySelectorAll('.mg-diff-btn').forEach(btn => {
+        const active = btn.getAttribute('data-mg-diff') === diffKey;
+        btn.className = active
+          ? 'mg-diff-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white'
+          : 'mg-diff-btn cute-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-cream-100 text-cocoa-700 hover:bg-cream-200';
+      });
+
+      const labelMap = { low: '🌱 低難度', medium: '🌿 中難度', high: '🌳 高難度' };
+      ['seq2', 'sort2', 'emotion', 'trace'].forEach(prefix => {
+        const badge = document.getElementById(`${prefix}-diff-badge`);
+        if (badge) badge.textContent = labelMap[diffKey];
+      });
+
+      initSeq2Round();
+      initSort2Round();
+      renderEmotionGame();
+      updateTraceDifficultyGuide();
+      resizeAndDrawTraceCanvas();
+    }
+
+    function logMiniGameToTracker(gameTitle, domainLabel, defaultNote) {
+      let targetDay = null;
+      for (let d = 1; d <= 21; d++) {
+        if (!stampsData[d]) {
+          targetDay = d;
+          break;
+        }
+      }
+      if (!targetDay) {
+        earnCoins(COINS_PER_CHECKIN, `小遊戲「${gameTitle}」`);
+        switchTab('checkin');
+        showToast(`21 天已全勤！再送您 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+        return;
+      }
+      const diffTextMap = { low: '低難度', medium: '中難度', high: '高難度' };
+      const todayStr = new Date().toLocaleDateString('zh-HK', { month: 'short', day: 'numeric' });
+      stampsData[targetDay] = {
+        domain: domainLabel,
+        difficultyLabel: diffTextMap[miniGameDifficulty],
+        note: `玩了小遊戲「${gameTitle}」【${diffTextMap[miniGameDifficulty]}】—— ${defaultNote}`,
+        date: todayStr
+      };
+      saveStampsState();
+      earnCoins(COINS_PER_CHECKIN, `Day ${targetDay} 小遊戲「${gameTitle}」`);
+      renderTracker();
+      switchTab('checkin');
+      checkMilestoneToast(Object.keys(stampsData).length, targetDay);
+    }
+
+    // Game 1: 2-Step Command
+    function initSeq2Round() {
+      seq2StepIndex = 0;
+      const pool = [...seq2SceneCatalog].sort(() => Math.random() - 0.5);
+      const first = pool[0];
+      const second = pool[1];
+
+      const pill = document.getElementById('seq2-feedback-pill');
+      if (pill) {
+        pill.textContent = '等待點選中…';
+        pill.className = 'px-4 py-2.5 rounded-2xl bg-white border border-cream-200 text-xs sm:text-sm font-bold text-cocoa-800 shrink-0 text-center';
+      }
+
+      const instEl = document.getElementById('seq2-instruction-text');
+      if (miniGameDifficulty === 'low') {
+        seq2Queue = [first];
+        if (instEl) instEl.textContent = `請點一下「${first.label}」`;
+      } else if (miniGameDifficulty === 'medium') {
+        seq2Queue = [first, second];
+        if (instEl) instEl.textContent = `先點一下「${first.label}」，然後點一下「${second.label}」`;
+      } else {
+        seq2Queue = [first, second];
+        if (instEl) instEl.textContent = `留心次序！先點「${first.label}」，再點「${second.label}」`;
+      }
+
+      renderSeq2Scene(pool);
+    }
+
+    function renderSeq2Scene(items) {
+      const grid = document.getElementById('seq2-scene-grid');
+      const progressEl = document.getElementById('seq2-step-progress');
+      if (!grid) return;
+
+      const currentTarget = seq2Queue[seq2StepIndex];
+      if (progressEl) {
+        if (!currentTarget) {
+          progressEl.textContent = '本題步驟已完成！';
+        } else if (miniGameDifficulty === 'low') {
+          progressEl.textContent = `目標：找出「${currentTarget.label}」`;
+        } else {
+          progressEl.textContent = `進度：第 ${seq2StepIndex + 1} / ${seq2Queue.length} 步（現在找：${currentTarget.label}）`;
+        }
+      }
+
+      grid.innerHTML = items.map(item => {
+        const done = seq2Queue.slice(0, seq2StepIndex).some(q => q.id === item.id);
+        const hint = miniGameDifficulty === 'low' && currentTarget && currentTarget.id === item.id;
+        return `
+          <button type="button" onclick="handleSeq2Pick('${item.id}')" class="cute-btn p-4 rounded-2xl border-2 text-center transition-all flex flex-col items-center justify-center gap-2 ${
+            done
+              ? 'bg-sage-100 border-sage-500 opacity-85'
+              : hint
+                ? `${item.color} ring-2 ring-sage-500`
+                : item.color
+          }">
+            <div class="w-11 h-11 rounded-2xl bg-white/90 flex items-center justify-center text-xl shadow-2xs">
+              <i class="fa-solid ${item.icon}"></i>
+            </div>
+            <span class="font-bold text-sm text-cocoa-900">${item.label}</span>
+            ${done ? '<span class="text-[11px] font-bold text-sage-700">✓ 已完成</span>' : ''}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function handleSeq2Pick(pickedId) {
+      const pill = document.getElementById('seq2-feedback-pill');
+      if (seq2StepIndex >= seq2Queue.length) {
+        initSeq2Round();
+        return;
+      }
+      const expected = seq2Queue[seq2StepIndex];
+      const pickedObj = seq2SceneCatalog.find(x => x.id === pickedId);
+
+      if (pickedId === expected.id) {
+        seq2StepIndex++;
+        if (seq2StepIndex >= seq2Queue.length) {
+          seq2Score++;
+          document.getElementById('seq2-score').textContent = seq2Score;
+          if (pill) {
+            pill.textContent = '🎉 全部答啱！好叻呀！';
+            pill.className = 'px-4 py-2.5 rounded-2xl bg-sage-600 text-white text-xs sm:text-sm font-bold shrink-0 text-center stamp-pop';
+          }
+          renderSeq2Scene([...seq2SceneCatalog].sort(() => Math.random() - 0.5));
+          setTimeout(() => {
+            if (activeTab === 'minigames' && currentMiniGame === 'seq2' && seq2StepIndex >= seq2Queue.length) {
+              initSeq2Round();
+            }
+          }, 1200);
+        } else {
+          if (pill) {
+            pill.textContent = `👍 啱喇！下一步搵「${seq2Queue[seq2StepIndex].label}」`;
+            pill.className = 'px-4 py-2.5 rounded-2xl bg-lagoon-100 text-lagoon-800 border border-lagoon-200 text-xs sm:text-sm font-bold shrink-0 text-center';
+          }
+          renderSeq2Scene([...seq2SceneCatalog]);
+        }
+      } else if (pill) {
+        pill.textContent = `差少少！啱啱點咗「${pickedObj ? pickedObj.label : ''}」，再試一次`;
+        pill.className = 'px-4 py-2.5 rounded-2xl bg-warmorange-100 text-warmorange-700 border border-warmorange-200 text-xs sm:text-sm font-bold shrink-0 text-center';
+      }
+    }
+
+    // Game 2: Dual-Attribute Classifier
+    function initSort2Round() {
+      sort2SelectedIds.clear();
+      const color = sort2Colors[Math.floor(Math.random() * sort2Colors.length)];
+      const shape = sort2Shapes[Math.floor(Math.random() * sort2Shapes.length)];
+      sort2Rule = { color, shape };
+
+      const pool = [];
+      for (let i = 0; i < 8; i++) {
+        pool.push({
+          id: `s2-${i}-${Math.random().toString(36).slice(2, 6)}`,
+          color: sort2Colors[Math.floor(Math.random() * sort2Colors.length)],
+          shape: sort2Shapes[Math.floor(Math.random() * sort2Shapes.length)]
+        });
+      }
+      pool[0] = { id: `m1-${Date.now()}`, color, shape };
+      pool[1] = { id: `m2-${Date.now()}`, color, shape };
+      if (miniGameDifficulty === 'high') {
+        pool[2] = { id: `m3-${Date.now()}`, color, shape };
+      }
+
+      const count = miniGameDifficulty === 'low' ? 6 : 8;
+      sort2Items = pool.slice(0, count).sort(() => Math.random() - 0.5);
+
+      const ruleEl = document.getElementById('sort2-rule-text');
+      const hintEl = document.getElementById('sort2-sub-hint');
+      const fbBox = document.getElementById('sort2-feedback-box');
+      if (fbBox) fbBox.classList.add('hidden');
+
+      if (ruleEl) {
+        ruleEl.textContent = miniGameDifficulty === 'low'
+          ? `請揀出所有「${color.label}」嘅「${shape.label}」`
+          : `請同時符合兩個條件：揀出所有「${color.label}」＋「${shape.label}」`;
+      }
+      if (hintEl) {
+        hintEl.textContent = miniGameDifficulty === 'high'
+          ? '高難度挑戰：仔細比對顏色與形狀，揀齊後按「核對答案」。'
+          : '顏色同形狀都要啱先算，揀好按「核對答案」。';
+      }
+
+      renderSort2Grid();
+    }
+
+    function renderSort2Grid() {
+      const grid = document.getElementById('sort2-items-grid');
+      const badge = document.getElementById('sort2-found-badge');
+      if (badge) badge.textContent = `已揀 ${sort2SelectedIds.size} 個`;
+      if (!grid) return;
+
+      grid.innerHTML = sort2Items.map(item => {
+        const sel = sort2SelectedIds.has(item.id);
+        return `
+          <button type="button" onclick="toggleSort2Item('${item.id}')" class="cute-btn p-4 rounded-2xl border-2 transition-all flex flex-col items-center justify-center gap-2 ${
+            sel ? 'bg-sage-50 border-sage-600 ring-2 ring-sage-300' : item.color.bg
+          }">
+            <svg width="46" height="46" viewBox="0 0 48 48" fill="${item.color.hex}">
+              ${item.shape.svg}
+            </svg>
+            <span class="text-xs font-bold text-cocoa-800">${item.color.label}・${item.shape.label}</span>
+            <span class="text-[11px] font-bold ${sel ? 'text-sage-700' : 'text-cocoa-600/70'}">${sel ? '✓ 已揀選' : '點擊揀選'}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleSort2Item(id) {
+      if (sort2SelectedIds.has(id)) sort2SelectedIds.delete(id);
+      else sort2SelectedIds.add(id);
+      renderSort2Grid();
+    }
+
+    function checkSort2Answer() {
+      const fbBox = document.getElementById('sort2-feedback-box');
+      if (!fbBox || !sort2Rule) return;
+      fbBox.classList.remove('hidden');
+
+      const expected = new Set(
+        sort2Items
+          .filter(x => x.color.key === sort2Rule.color.key && x.shape.key === sort2Rule.shape.key)
+          .map(x => x.id)
+      );
+      const isExact = expected.size === sort2SelectedIds.size && [...expected].every(id => sort2SelectedIds.has(id));
+
+      if (isExact) {
+        sort2Score++;
+        document.getElementById('sort2-score').textContent = sort2Score;
+        fbBox.className = 'p-4 rounded-2xl bg-sage-100 border border-sage-300 text-sage-800 text-xs sm:text-sm font-bold fade-in';
+        fbBox.textContent = `🎉 答啱晒！搵齊所有「${sort2Rule.color.label}＋${sort2Rule.shape.label}」（共 ${expected.size} 個）！`;
+        setTimeout(() => {
+          if (activeTab === 'minigames' && currentMiniGame === 'sort2') initSort2Round();
+        }, 1200);
+      } else {
+        fbBox.className = 'p-4 rounded-2xl bg-warmorange-100 border border-warmorange-300 text-warmorange-800 text-xs sm:text-sm font-bold fade-in';
+        fbBox.textContent = `💡 再檢查一下係咪同時符合「${sort2Rule.color.label}」同「${sort2Rule.shape.label}」（共 ${expected.size} 個）。`;
+      }
+    }
+
+    // Game 3: Emotion Weather
+    function renderEmotionGame() {
+      const sc = emotionScenarios[emotionIndex % emotionScenarios.length];
+      document.getElementById('emotion-scenario-tag').textContent = `情境 ${(emotionIndex % emotionScenarios.length) + 1} / ${emotionScenarios.length}`;
+      document.getElementById('emotion-scenario-title').textContent = sc.title;
+      document.getElementById('emotion-scenario-desc').textContent = miniGameDifficulty === 'low'
+        ? `${sc.desc}（提示：${sc.lowHint}）`
+        : sc.desc;
+
+      const respSec = document.getElementById('emotion-response-section');
+      if (respSec) respSec.classList.toggle('hidden', miniGameDifficulty === 'low');
+
+      const wGrid = document.getElementById('emotion-weather-choices');
+      wGrid.innerHTML = emotionWeathers.map(w => {
+        const active = emotionPickedWeather === w.key;
+        return `
+          <button type="button" onclick="pickEmotionWeather('${w.key}')" class="cute-btn p-3.5 rounded-2xl border-2 text-center flex flex-col items-center gap-1 ${
+            active ? `${w.tone} ring-2 ring-sage-500` : 'bg-white border-cream-200 hover:bg-cream-50'
+          }">
+            <span class="text-2xl">${w.emoji}</span>
+            <span class="font-bold text-sm text-cocoa-900">${w.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      const rGrid = document.getElementById('emotion-response-choices');
+      rGrid.innerHTML = sc.responses.map((r, idx) => {
+        const active = emotionPickedResponseIdx === idx;
+        return `
+          <button type="button" onclick="pickEmotionResponse(${idx})" class="cute-btn p-3.5 rounded-2xl border-2 text-left text-xs sm:text-sm font-semibold ${
+            active ? 'bg-candy-skysoft border-lagoon-500 text-cocoa-900 ring-2 ring-lagoon-200' : 'bg-white border-cream-200 text-cocoa-800 hover:bg-cream-50'
+          }">
+            ${r.text}
+          </button>
+        `;
+      }).join('');
+
+      evaluateEmotionFeedback();
+    }
+
+    function pickEmotionWeather(key) {
+      emotionPickedWeather = key;
+      renderEmotionGame();
+    }
+
+    function pickEmotionResponse(idx) {
+      emotionPickedResponseIdx = idx;
+      renderEmotionGame();
+    }
+
+    function evaluateEmotionFeedback() {
+      const sc = emotionScenarios[emotionIndex % emotionScenarios.length];
+      const fbBox = document.getElementById('emotion-feedback-box');
+      if (!emotionPickedWeather) {
+        fbBox.classList.add('hidden');
+        return;
+      }
+      fbBox.classList.remove('hidden');
+      const wObj = emotionWeathers.find(w => w.key === emotionPickedWeather);
+      const isRight = emotionPickedWeather === sc.correctWeather;
+
+      if (miniGameDifficulty === 'low') {
+        if (isRight) {
+          emotionScore++;
+          document.getElementById('emotion-score').textContent = emotionScore;
+          fbBox.innerHTML = `☀️ <strong>好啱呀！</strong>「${wObj.emoji} ${wObj.label}」好貼切，家長可以順便抱抱孩子並肯定佢嘅感受。`;
+        } else {
+          fbBox.innerHTML = `💬 你揀咗「${wObj.emoji} ${wObj.label}」。${sc.lowHint}`;
+        }
+        return;
+      }
+
+      if (emotionPickedResponseIdx === null) {
+        fbBox.innerHTML = isRight
+          ? `👍 情緒天氣揀啱咗「${wObj.emoji} ${wObj.label}」！請再揀埋第二步回應句。`
+          : `💡 你揀咗「${wObj.emoji} ${wObj.label}」，亦可以試揀埋第二步回應句。`;
+        return;
+      }
+
+      const rObj = sc.responses[emotionPickedResponseIdx];
+      if (isRight && rObj.best) {
+        emotionScore++;
+        document.getElementById('emotion-score').textContent = emotionScore;
+        fbBox.innerHTML = `🎉 <strong>超棒嘅小偵探！</strong>「${wObj.emoji} ${wObj.label}」配搭呢句回應好有智慧！`;
+      } else if (!rObj.best) {
+        fbBox.innerHTML = `🌱 試下揀另一句更安全、可以表達需要嘅句子？`;
+      } else {
+        fbBox.innerHTML = `💡 回應句揀得唔錯！再諗下「${sc.title}」嗰陣心入面係邊種情緒天氣？`;
+      }
+    }
+
+    function nextEmotionScenario() {
+      emotionIndex = (emotionIndex + 1) % emotionScenarios.length;
+      emotionPickedWeather = null;
+      emotionPickedResponseIdx = null;
+      renderEmotionGame();
+    }
+
+    // Game 4: Pre-Writing Tracing Canvas
+    function setTracePattern(pat) {
+      tracePattern = pat;
+      document.querySelectorAll('.trace-pat-btn').forEach(btn => {
+        const active = btn.getAttribute('data-pat') === pat;
+        btn.className = active
+          ? 'trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-lagoon-600 text-white'
+          : 'trace-pat-btn px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white text-cocoa-700 border border-cream-200';
+      });
+      traceStrokes = [];
+      resizeAndDrawTraceCanvas();
+    }
+
+    function setTraceColor(hex, btnEl) {
+      traceColor = hex;
+      document.querySelectorAll('.trace-color-btn').forEach(b => b.classList.remove('ring-2', 'ring-offset-2', 'ring-cocoa-800'));
+      if (btnEl) btnEl.classList.add('ring-2', 'ring-offset-2', 'ring-cocoa-800');
+    }
+
+    function setTraceSize(px, btnEl) {
+      traceSize = px;
+      document.querySelectorAll('.trace-size-btn').forEach(b => {
+        b.className = 'trace-size-btn px-2 py-1 rounded-lg text-xs font-bold bg-white border border-cream-200 text-cocoa-700';
+      });
+      if (btnEl) btnEl.className = 'trace-size-btn px-2 py-1 rounded-lg text-xs font-bold bg-cocoa-800 text-white';
+    }
+
+    function updateTraceDifficultyGuide() {
+      const el = document.getElementById('trace-difficulty-guide');
+      if (!el) return;
+      if (miniGameDifficulty === 'low') {
+        el.innerHTML = '🌱 <strong>低難度引導：</strong>虛線較粗、起點有橙色圓點，用手指或粗筆慢慢描過即可！';
+      } else if (miniGameDifficulty === 'medium') {
+        el.innerHTML = '🌿 <strong>中難度引導：</strong>跟隨 K2 前書寫虛線軌跡描畫，留意由左至右、由上而下方向。';
+      } else {
+        el.innerHTML = '🌳 <strong>高難度引導：</strong>挑戰精細控制！貼近虛線描畫，亦可喺旁邊空白位再畫一次。';
+      }
+    }
+
+    function clearTraceCanvas() {
+      traceStrokes = [];
+      currentTraceStroke = [];
+      resizeAndDrawTraceCanvas();
+      showToast('已清除畫板，可以重新描畫！', 'info');
+    }
+
+    function completeTracePractice() {
+      const names = {
+        straight: '直線', diagonal: '斜線', cross: '交叉',
+        wave: '波浪線', circle: '圓形', square: '正方形', stroke1: '筆劃（一／十）'
+      };
+      logMiniGameToTracker(
+        `運筆軌跡小畫板（${names[tracePattern] || '描線'}）`,
+        '寫字與前書寫',
+        `練習描畫「${names[tracePattern] || '描線'}」軌跡，手眼協調有進步！`
+      );
+    }
+
+    function resizeAndDrawTraceCanvas() {
+      const canvas = document.getElementById('trace-canvas');
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+
+      const ctx = canvas.getContext('2d');
+      ctx.save();
+      ctx.scale(dpr, dpr);
+      ctx.clearRect(0, 0, rect.width, rect.height);
+
+      drawTraceGuide(ctx, rect.width, rect.height);
+
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = traceColor;
+      ctx.lineWidth = traceSize;
+
+      const all = currentTraceStroke.length > 0 ? [...traceStrokes, currentTraceStroke] : traceStrokes;
+      for (const stroke of all) {
+        if (!stroke.length) continue;
+        ctx.beginPath();
+        ctx.moveTo(stroke[0].x, stroke[0].y);
+        for (let i = 1; i < stroke.length; i++) ctx.lineTo(stroke[i].x, stroke[i].y);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    function drawTraceGuide(ctx, w, h) {
+      ctx.save();
+      ctx.strokeStyle = '#94B8AC';
+      ctx.lineWidth = miniGameDifficulty === 'low' ? 5 : miniGameDifficulty === 'high' ? 2 : 3;
+      ctx.setLineDash([10, 8]);
+
+      const cx = w / 2;
+      const cy = h / 2;
+      const padX = Math.min(w * 0.16, 90);
+      const r = Math.min(w, h) * 0.28;
+
+      if (tracePattern === 'straight') {
+        ctx.beginPath();
+        ctx.moveTo(padX, cy);
+        ctx.lineTo(w - padX, cy);
+        ctx.stroke();
+        drawStartDot(ctx, padX, cy);
+      } else if (tracePattern === 'diagonal') {
+        ctx.beginPath();
+        ctx.moveTo(padX, h * 0.72);
+        ctx.lineTo(w - padX, h * 0.28);
+        ctx.stroke();
+        drawStartDot(ctx, padX, h * 0.72);
+      } else if (tracePattern === 'cross') {
+        ctx.beginPath();
+        ctx.moveTo(cx - r, cy - r);
+        ctx.lineTo(cx + r, cy + r);
+        ctx.moveTo(cx + r, cy - r);
+        ctx.lineTo(cx - r, cy + r);
+        ctx.stroke();
+        drawStartDot(ctx, cx - r, cy - r);
+      } else if (tracePattern === 'wave') {
+        ctx.beginPath();
+        const amp = Math.min(h * 0.18, 40);
+        for (let x = padX; x <= w - padX; x += 6) {
+          const t = (x - padX) / Math.max(1, (w - 2 * padX));
+          const y = cy + Math.sin(t * Math.PI * 3) * amp;
+          if (x === padX) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+        drawStartDot(ctx, padX, cy);
+      } else if (tracePattern === 'circle') {
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.stroke();
+        drawStartDot(ctx, cx + r, cy);
+      } else if (tracePattern === 'square') {
+        ctx.beginPath();
+        ctx.rect(cx - r, cy - r, r * 2, r * 2);
+        ctx.stroke();
+        drawStartDot(ctx, cx - r, cy - r);
+      } else if (tracePattern === 'stroke1') {
+        const topY = h * 0.3;
+        ctx.beginPath();
+        ctx.moveTo(cx - r * 0.8, topY);
+        ctx.lineTo(cx + r * 0.8, topY);
+        const botY = h * 0.68;
+        ctx.moveTo(cx - r * 0.8, botY);
+        ctx.lineTo(cx + r * 0.8, botY);
+        ctx.moveTo(cx, botY - r * 0.65);
+        ctx.lineTo(cx, botY + r * 0.65);
+        ctx.stroke();
+        drawStartDot(ctx, cx - r * 0.8, topY);
+      }
+      ctx.restore();
+    }
+
+    function drawStartDot(ctx, x, y) {
+      ctx.save();
+      ctx.setLineDash([]);
+      ctx.fillStyle = '#F27835';
+      ctx.beginPath();
+      ctx.arc(x, y, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function getCanvasPoint(canvas, clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      return { x: clientX - rect.left, y: clientY - rect.top };
+    }
+
+    function bindTraceCanvasEvents() {
+      const canvas = document.getElementById('trace-canvas');
+      if (!canvas) return;
+
+      const startAt = (pt) => {
+        traceDrawing = true;
+        currentTraceStroke = [pt];
+        resizeAndDrawTraceCanvas();
+      };
+      const moveTo = (pt) => {
+        if (!traceDrawing) return;
+        currentTraceStroke.push(pt);
+        resizeAndDrawTraceCanvas();
+      };
+      const endAt = () => {
+        if (!traceDrawing) return;
+        traceDrawing = false;
+        if (currentTraceStroke.length > 0) {
+          traceStrokes.push(currentTraceStroke);
+          currentTraceStroke = [];
+        }
+        resizeAndDrawTraceCanvas();
+      };
+
+      canvas.addEventListener('mousedown', (e) => startAt(getCanvasPoint(canvas, e.clientX, e.clientY)));
+      window.addEventListener('mousemove', (e) => {
+        if (traceDrawing) moveTo(getCanvasPoint(canvas, e.clientX, e.clientY));
+      });
+      window.addEventListener('mouseup', endAt);
+
+      canvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          e.preventDefault();
+          startAt(getCanvasPoint(canvas, e.touches[0].clientX, e.touches[0].clientY));
+        }
+      }, { passive: false });
+
+      canvas.addEventListener('touchmove', (e) => {
+        if (traceDrawing && e.touches.length > 0) {
+          e.preventDefault();
+          moveTo(getCanvasPoint(canvas, e.touches[0].clientX, e.touches[0].clientY));
+        }
+      }, { passive: false });
+
+      canvas.addEventListener('touchend', endAt);
+      canvas.addEventListener('touchcancel', endAt);
+
+      window.addEventListener('resize', () => {
+        if (activeTab === 'minigames' && currentMiniGame === 'trace') resizeAndDrawTraceCanvas();
+      });
+    }
+
+    // =====================================================================
+    // 5. 21-DAY HABIT TRACKER, TOY STATION, SURVEY & COINS STATE
+    // =====================================================================
+    const LS_KEYS = {
+      STAMPS: 'eetc_k2_21day_stamps_v3',
+      TOYS: 'eetc_k2_toy_stock_v3',
+      RESERVATIONS: 'eetc_k2_toy_reservations_v3',
+      COINS: 'eetc_k2_coins_balance_v3',
+      COIN_EARNED: 'eetc_k2_coins_earned_v3',
+      COIN_LEDGER: 'eetc_k2_coin_ledger_v3',
+      CARNIVAL_PASSES: 'eetc_k2_carnival_passes_v3'
+    };
+
+    const COINS_PER_CHECKIN = 10;
+
+    const initialToyKits = [
+      {
+        id: 'kit-writing',
+        domain: '寫字與前書寫',
+        name: '三指握筆與剪紙探索包',
+        icon: 'fa-pencil',
+        stock: 4,
+        desc: '內含三角輔助握筆器、安全圓頭練習剪刀、運筆卡及小衣夾，適合 4–5 歲小肌肉訓練。'
+      },
+      {
+        id: 'kit-cognitive',
+        domain: '認知能力',
+        name: '數概念與雙重分類配對盒',
+        icon: 'fa-cubes',
+        stock: 3,
+        desc: '內含木質幾何積木、1–10 數點卡及顏色形狀分類板，方便家居玩配對與點數遊戲。'
+      },
+      {
+        id: 'kit-social',
+        domain: '社交與情緒',
+        name: '情緒天氣與桌遊輪候包',
+        icon: 'fa-face-smile-beam',
+        stock: 3,
+        desc: '內含情緒天氣轉盤、情境故事卡及簡單輪流桌遊，助孩子學習表達情緒與等待。'
+      },
+      {
+        id: 'kit-gross',
+        domain: '大肌肉與協調',
+        name: '平衡木膠紙與氣球協調組',
+        icon: 'fa-child-reaching',
+        stock: 2,
+        desc: '內含安全防滑地線膠紙、輕軟波及拋接豆袋，讓小朋友在客廳或公園安全放電。'
+      }
+    ];
+
+    function parseJsonSafe(raw, fallback) {
+      if (!raw) return fallback;
+      try {
+        return JSON.parse(raw);
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    let stampsData = parseJsonSafe(safeStorage.getItem(LS_KEYS.STAMPS), {});
+    let toyKits = parseJsonSafe(safeStorage.getItem(LS_KEYS.TOYS), null) || initialToyKits.map(x => ({ ...x }));
+    let reservations = parseJsonSafe(safeStorage.getItem(LS_KEYS.RESERVATIONS), null) || [
+      { toyName: '三指握筆與剪紙探索包', childName: '陳梓朗（K2 彩虹組）', pickupDate: '2026-03-18' }
+    ];
+
+    let coinBalance = Number(safeStorage.getItem(LS_KEYS.COINS) || '0') || 0;
+    let coinEarnedTotal = Number(safeStorage.getItem(LS_KEYS.COIN_EARNED) || '0') || 0;
+    let coinLedger = parseJsonSafe(safeStorage.getItem(LS_KEYS.COIN_LEDGER), []);
+    let carnivalPasses = parseJsonSafe(safeStorage.getItem(LS_KEYS.CARNIVAL_PASSES), []);
+
+    function saveStampsState() {
+      safeStorage.setItem(LS_KEYS.STAMPS, JSON.stringify(stampsData));
+    }
+
+    function saveCoinsState() {
+      safeStorage.setItem(LS_KEYS.COINS, String(coinBalance));
+      safeStorage.setItem(LS_KEYS.COIN_EARNED, String(coinEarnedTotal));
+      safeStorage.setItem(LS_KEYS.COIN_LEDGER, JSON.stringify(coinLedger));
+      safeStorage.setItem(LS_KEYS.CARNIVAL_PASSES, JSON.stringify(carnivalPasses));
+      updateCoinDisplays();
+    }
+
+    function updateCoinDisplays() {
+      document.querySelectorAll('.coin-balance-display').forEach(el => {
+        el.textContent = coinBalance;
+      });
+      const earnedEl = document.getElementById('coin-earned-total');
+      if (earnedEl) earnedEl.textContent = coinEarnedTotal;
+    }
+
+    function earnCoins(amount, label) {
+      coinBalance += amount;
+      coinEarnedTotal += amount;
+      const dateStr = new Date().toLocaleDateString('zh-HK', { month: 'short', day: 'numeric' });
+      coinLedger.unshift({ type: 'earn', amount, label, date: dateStr });
+      if (coinLedger.length > 30) coinLedger = coinLedger.slice(0, 30);
+      saveCoinsState();
+      renderCarnival();
+    }
+
+    function checkMilestoneToast(totalCount, dayNum) {
+      if (totalCount === 3) {
+        showToast(`🎉 解鎖「新手神隊友（3天）」並獲得 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+      } else if (totalCount === 10) {
+        showToast(`🏆 解鎖「生活遊戲王（10天）」並獲得 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+      } else if (totalCount === 21) {
+        showToast(`👑 全勤解鎖「家居訓練之星（21天）」並獲得 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+      } else {
+        showToast(`🪙 Day ${dayNum} 打卡成功！獲得 +${COINS_PER_CHECKIN} 金幣！`, 'success');
+      }
+    }
+
+    function renderTracker() {
+      const board = document.getElementById('stamp-board-grid');
+      if (!board) return;
+
+      const stampedKeys = Object.keys(stampsData).map(Number).sort((a, b) => a - b);
+      const count = stampedKeys.length;
+      const pct = Math.round((count / 21) * 100);
+
+      document.getElementById('tracker-days-text').textContent = count;
+      document.getElementById('tracker-pct-text').textContent = `${pct}%`;
+      document.getElementById('tracker-progress-bar').style.width = `${pct}%`;
+
+      const mobCount = document.getElementById('header-stamp-count-mobile');
+      if (mobCount) mobCount.textContent = count;
+      const navBadge = document.getElementById('nav-stamp-badge');
+      if (navBadge) navBadge.textContent = count;
+
+      board.innerHTML = '';
+      for (let d = 1; d <= 21; d++) {
+        const record = stampsData[d];
+        const isMilestone = d === 3 || d === 10 || d === 21;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => openCheckinModal(d);
+
+        if (record) {
+          btn.className = 'relative aspect-square rounded-2xl border-2 border-sage-500 bg-sage-50 p-2 flex flex-col items-center justify-center transition-all hover:shadow-xs';
+          btn.innerHTML = `
+            <span class="text-[11px] font-bold text-sage-700 mb-0.5">Day ${d}</span>
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-warmorange-400 to-warmorange-500 text-white flex items-center justify-center shadow-xs stamp-pop">
+              <i class="fa-solid fa-star text-sm"></i>
+            </div>
+            <span class="text-[10px] font-bold text-sage-700 truncate max-w-full mt-1">${record.domain.slice(0, 4)}</span>
+          `;
+        } else {
+          btn.className = `relative aspect-square rounded-2xl border-2 p-2 flex flex-col items-center justify-center transition-all ${
+            isMilestone
+              ? 'border-dashed border-warmorange-400 bg-warmorange-50/60 hover:bg-warmorange-100/60'
+              : 'border-cream-200 bg-cream-50 hover:border-sage-400'
+          }`;
+          btn.innerHTML = `
+            <span class="text-xs font-bold ${isMilestone ? 'text-warmorange-600' : 'text-cocoa-700'}">Day ${d}</span>
+            ${isMilestone
+              ? '<span class="text-[10px] font-bold text-warmorange-600 mt-1">🏅 徽章</span>'
+              : '<span class="text-[10px] text-cocoa-600/60 mt-1">點擊打卡</span>'}
+          `;
+        }
+        board.appendChild(btn);
+      }
+
+      [
+        { id: 'badge-card-3', req: 3 },
+        { id: 'badge-card-10', req: 10 },
+        { id: 'badge-card-21', req: 21 }
+      ].forEach(b => {
+        const card = document.getElementById(b.id);
+        if (!card) return;
+        const pill = card.querySelector('.badge-pill');
+        if (count >= b.req) {
+          card.classList.remove('opacity-60', 'bg-cream-50/70', 'border-cream-200');
+          card.classList.add('bg-white', 'border-warmorange-300', 'shadow-xs');
+          pill.textContent = '已解鎖！';
+          pill.className = 'badge-pill text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-warmorange-500 text-white';
+        } else {
+          card.classList.add('opacity-60', 'bg-cream-50/70', 'border-cream-200');
+          card.classList.remove('bg-white', 'border-warmorange-300', 'shadow-xs');
+          pill.textContent = `${b.req} 天解鎖`;
+          pill.className = 'badge-pill text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-200 text-cocoa-700';
+        }
+      });
+
+      const feed = document.getElementById('tracker-notes-feed');
+      if (!feed) return;
+      if (stampedKeys.length === 0) {
+        feed.innerHTML = `<div class="p-4 rounded-2xl bg-cream-50 border border-cream-200 text-xs text-cocoa-600 text-center">尚未有打卡紀錄，點擊左側任意「Day」方格即可打卡賺金幣！</div>`;
+      } else {
+        feed.innerHTML = stampedKeys.slice().reverse().map(d => {
+          const r = stampsData[d];
+          return `
+            <div onclick="openCheckinModal(${d})" class="cursor-pointer p-3 rounded-2xl bg-cream-50 hover:bg-sage-50/70 border border-cream-200 transition-colors space-y-1">
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-sage-700">Day ${d}・${r.domain}${r.difficultyLabel ? `・${r.difficultyLabel}` : ''}</span>
+                <span class="text-cocoa-600 font-normal">${r.date}</span>
+              </div>
+              <p class="text-xs text-cocoa-800 leading-relaxed">${r.note}</p>
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    let currentModalDay = null;
+    function openCheckinModal(day) {
+      currentModalDay = day;
+      const modal = document.getElementById('checkin-modal');
+      const title = document.getElementById('ci-modal-title');
+      const form = document.getElementById('ci-form');
+      const viewBox = document.getElementById('ci-view-box');
+      const existing = stampsData[day];
+
+      if (existing) {
+        title.textContent = `Day ${day} 打卡紀錄`;
+        form.classList.add('hidden');
+        viewBox.classList.remove('hidden');
+        document.getElementById('ci-view-domain').textContent = existing.domain;
+        document.getElementById('ci-view-difficulty').textContent = existing.difficultyLabel || '中難度';
+        document.getElementById('ci-view-date').textContent = existing.date;
+        document.getElementById('ci-view-note').textContent = existing.note;
+      } else {
+        title.textContent = `Day ${day} 微習慣打卡`;
+        form.classList.remove('hidden');
+        viewBox.classList.add('hidden');
+        document.getElementById('ci-day-input').value = day;
+        document.getElementById('ci-note-input').value = '';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckinModal() {
+      const modal = document.getElementById('checkin-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitDayCheckin(e) {
+      e.preventDefault();
+      const day = Number(document.getElementById('ci-day-input').value);
+      const domain = document.getElementById('ci-domain-select').value;
+      const note = document.getElementById('ci-note-input').value.trim() || '完成每日 5 分鐘生活訓練，親子互動開心！';
+      const dateStr = new Date().toLocaleDateString('zh-HK', { month: 'short', day: 'numeric' });
+
+      stampsData[day] = { domain, difficultyLabel: '中難度', note, date: dateStr };
+      saveStampsState();
+      earnCoins(COINS_PER_CHECKIN, `Day ${day} 打卡（${domain}）`);
+      closeCheckinModal();
+      renderTracker();
+      checkMilestoneToast(Object.keys(stampsData).length, day);
+    }
+
+    function removeDayStamp() {
+      if (!currentModalDay) return;
+      delete stampsData[currentModalDay];
+      saveStampsState();
+      closeCheckinModal();
+      renderTracker();
+      showToast(`已取消 Day ${currentModalDay} 印章`, 'info');
+    }
+
+    function openResetModal() {
+      const m = document.getElementById('reset-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const m = document.getElementById('reset-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function confirmResetTracker() {
+      stampsData = {};
+      coinBalance = 0;
+      coinEarnedTotal = 0;
+      coinLedger = [];
+      carnivalPasses = [];
+      saveStampsState();
+      saveCoinsState();
+      const latestBox = document.getElementById('carnival-latest-outcome');
+      if (latestBox) latestBox.classList.add('hidden');
+      closeResetModal();
+      renderTracker();
+      renderCarnival();
+      showToast('已重置打卡與金幣示範進度！', 'info');
+    }
+
+    // Toy Borrowing Station
+    function renderToyKits() {
+      const grid = document.getElementById('toy-kits-grid');
+      if (!grid) return;
+      grid.innerHTML = toyKits.map(kit => {
+        const available = kit.stock > 0;
+        return `
+          <div class="cute-card bg-white p-5 border border-cream-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="px-2.5 py-1 rounded-lg bg-candy-mintsoft text-sage-700 text-xs font-bold">${kit.domain}</span>
+                ${available
+                  ? `<span class="px-2.5 py-1 rounded-full bg-sage-100 text-sage-700 text-xs font-bold">剩餘 ${kit.stock} 套</span>`
+                  : `<span class="px-2.5 py-1 rounded-full bg-cream-200 text-cocoa-700 text-xs font-bold">已全部借出</span>`}
+              </div>
+              <div class="flex items-start gap-2.5 mb-2">
+                <div class="w-9 h-9 rounded-xl bg-candy-peachsoft text-warmorange-600 flex items-center justify-center text-sm shrink-0 mt-0.5">
+                  <i class="fa-solid ${kit.icon}"></i>
+                </div>
+                <h4 class="font-bold text-cocoa-900 text-base leading-snug">${kit.name}</h4>
+              </div>
+              <p class="text-xs text-cocoa-700 leading-relaxed mb-4">${kit.desc}</p>
+            </div>
+            <button type="button" onclick="openToyModal('${kit.id}')" ${!available ? 'disabled' : ''} class="cute-btn w-full py-2 rounded-xl font-bold text-xs sm:text-sm ${
+              available ? 'bg-sage-600 hover:bg-sage-700 text-white' : 'bg-cream-100 text-cocoa-600/50 cursor-not-allowed'
+            }">
+              ${available ? '預約借用' : '暫無存貨'}
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderReservations() {
+      const listEl = document.getElementById('reservation-list');
+      const badgeEl = document.getElementById('reservation-count-badge');
+      if (!listEl) return;
+      if (badgeEl) badgeEl.textContent = `${reservations.length} 筆預約`;
+
+      if (reservations.length === 0) {
+        listEl.innerHTML = `<p class="text-xs text-cocoa-600 text-center py-2">暫無預約紀錄</p>`;
+        return;
+      }
+      listEl.innerHTML = reservations.map(r => `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-2xl bg-cream-50 border border-cream-200 text-xs">
+          <div>
+            <span class="font-bold text-cocoa-900">${r.toyName}</span>
+            <span class="text-cocoa-600 block sm:inline sm:ml-2">・${r.childName}</span>
+          </div>
+          <span class="self-start sm:self-center px-2.5 py-1 rounded-lg bg-candy-skysoft text-lagoon-700 font-bold shrink-0">領取：${r.pickupDate}</span>
+        </div>
+      `).join('');
+    }
+
+    function openToyModal(kitId) {
+      const kit = toyKits.find(k => k.id === kitId);
+      if (!kit || kit.stock <= 0) return;
+      document.getElementById('tm-toy-id').value = kit.id;
+      document.getElementById('tm-toy-name').textContent = kit.name;
+      document.getElementById('tm-child-name').value = '';
+      const d = new Date();
+      d.setDate(d.getDate() + 1);
+      document.getElementById('tm-pickup-date').value = d.toISOString().split('T')[0];
+      const modal = document.getElementById('toy-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeToyModal() {
+      const modal = document.getElementById('toy-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitToyReservation(e) {
+      e.preventDefault();
+      const kitId = document.getElementById('tm-toy-id').value;
+      const childName = document.getElementById('tm-child-name').value.trim();
+      const pickupDate = document.getElementById('tm-pickup-date').value;
+      const kit = toyKits.find(k => k.id === kitId);
+      if (kit && kit.stock > 0) {
+        kit.stock -= 1;
+        reservations.unshift({ toyName: kit.name, childName, pickupDate });
+        safeStorage.setItem(LS_KEYS.TOYS, JSON.stringify(toyKits));
+        safeStorage.setItem(LS_KEYS.RESERVATIONS, JSON.stringify(reservations));
+        showToast(`已為 ${childName} 預約「${kit.name}」！`, 'success');
+      }
+      closeToyModal();
+      renderToyKits();
+      renderReservations();
+    }
+
+    // Baseline Questionnaire
+    function handleBaselineSubmit(e) {
+      e.preventDefault();
+      const checked = Array.from(document.querySelectorAll('input[name="barriers"]:checked')).map(cb => cb.value);
+      if (checked.length === 0) {
+        showToast('請至少勾選一項目前遇到的困難', 'warning');
+        return;
+      }
+
+      const domKey = document.getElementById('survey-k2-domain').value;
+      const freq = document.getElementById('survey-freq').value;
+      const map = {
+        writing: { label: '寫字與前書寫（小肌肉）', game: '《食飯前「衣夾尋寶」》或《沖涼「玻璃霧氣畫畫」》', kit: '三指握筆與剪紙探索包' },
+        cognitive: { label: '認知能力', game: '《摺衫「配對分類員」》或《開飯「小管家點數」》', kit: '數概念與雙重分類配對盒' },
+        social: { label: '社交與情緒', game: '《睡前「情緒天氣報告」》或《桌面遊戲「輪流小挑戰」》', kit: '情緒天氣與桌遊輪候包' },
+        language: { label: '語言及溝通', game: '《沖涼/換衫「步驟小導演」》或《晚餐「新聞報導員」》', kit: '情緒天氣與桌遊輪候包' },
+        gross: { label: '大肌肉與身體協調', game: '《客廳「地板膠紙平衡木」》或《廊道「氣球排球賽」》', kit: '平衡木膠紙與氣球協調組' }
+      };
+      const rec = map[domKey] || map.writing;
+      const tips = checked.map(b => {
+        if (b === '時間不足') return '時間不足：把握每日 3–5 分鐘日常片段，或請家人／照顧者協助分擔。';
+        if (b === '不知從何入手') return '不知從何入手：先選「低難度」支架起步，照住 1 分鐘步驟卡慢慢玩。';
+        if (b === '孩子抗拒') return '孩子抗拒：用遊戲化口吻邀請，並以「儲金幣去 8 月大遊戲日」作鼓勵。';
+        return `家中缺乏教具：可於左側預約借用「${rec.kit}」，或用家中常見物品代替。`;
+      });
+
+      document.getElementById('personalized-plan-content').innerHTML = `
+        <p><strong>🎯 重點範疇：</strong>${rec.label}（每週目標：${freq} 次）</p>
+        <p><strong>🧸 推介微任務：</strong>${rec.game}</p>
+        <div class="pt-1 border-t border-candy-mint space-y-1">${tips.map(t => `<p>• ${t}</p>`).join('')}</div>
+      `;
+      document.getElementById('personalized-plan-box').classList.remove('hidden');
+      showToast('已生成專屬家庭支援建議！', 'success');
+    }
+
+    // =====================================================================
+    // 6. AUGUST CARNIVAL ADVENTURE LAND (6 BOOTHS + INTERACTIVE RESULTS)
+    // =====================================================================
+    const carnivalBoothsData = [
+      {
+        id: 'booth-ring',
+        name: '🌈 彩虹套圈圈大挑戰',
+        zone: '手眼協調・專注力',
+        cost: 10,
+        emoji: '🎯',
+        cardBg: 'bg-candy-pinksoft/70 border-candy-pink/40',
+        desc: '小朋友站好線位，瞄準彩色小柱套圈圈！練瞄準、力度控制與輪流排隊。',
+        gameType: 'ring',
+        outcomes: [
+          '🌈 成功套中 3 個彩虹圈圈！獲得「神射手小星星」貼紙一枚！',
+          '🎯 瞄準得好專心！差少少就套中大柱，獲得「勇氣小玩家」鼓勵印章！'
+        ]
+      },
+      {
+        id: 'booth-fish',
+        name: '🎣 魔法釣魚數數樂',
+        zone: '小肌肉・1–10 數概念',
+        cost: 10,
+        emoji: '🐟',
+        cardBg: 'bg-candy-skysoft/70 border-candy-sky/50',
+        desc: '用小釣竿釣起可愛海洋小魚，數一數釣到幾多條，再講出顏色或形狀！',
+        gameType: 'fish',
+        outcomes: [
+          '🐟 釣起咗 4 條色彩繽紛小魚，數數準確無誤！獲得「海洋小達人」獎章！',
+          '🎣 釣竿控制得好穩陣！成功釣起金色小魚，獲得「魔法小漁夫」印章！'
+        ]
+      },
+      {
+        id: 'booth-bridge',
+        name: '🌉 小勇士平衡木闖關',
+        zone: '大肌肉・動態平衡',
+        cost: 15,
+        emoji: '🦸',
+        cardBg: 'bg-candy-mintsoft/70 border-candy-mint/50',
+        desc: '化身小勇士走過彩虹平衡橋，中途單腳企穩數 5 秒，完成即獲勇氣印章！',
+        gameType: 'bridge',
+        outcomes: [
+          '🦸 穩穩陣陣走過彩虹平衡橋，單腳企穩超型！獲得「平衡小勇士」徽章！',
+          '🌉 順利完成平衡木闖關，身體協調好叻！獲得「冒險小英雄」印章！'
+        ]
+      },
+      {
+        id: 'booth-spin',
+        name: '🎡 幸運指令大轉盤',
+        zone: '語言理解・模仿表達',
+        cost: 15,
+        emoji: '🎲',
+        cardBg: 'bg-candy-lemonsoft/80 border-candy-lemon',
+        desc: '轉動大轉盤抽中「2 步指令」或「情緒天氣」小任務，完成即獲小禮品！',
+        gameType: 'spin',
+        outcomes: [
+          '🎡 轉中「先拍手再轉圈」任務，聽得清清楚楚！獲得「聆聽小明星」貼紙！',
+          '🎲 成功演繹「晴天開心」表情同句子，獲得「表情小演員」獎章！'
+        ]
+      },
+      {
+        id: 'booth-toss',
+        name: '🏀 笑哈哈投球入籃賽',
+        zone: '上肢協調・輸贏態度',
+        cost: 10,
+        emoji: '🎈',
+        cardBg: 'bg-candy-peachsoft/80 border-warmorange-300',
+        desc: '把軟球投進笑臉籃框，練習輪流投擲與開開心心接受挑戰結果！',
+        gameType: 'toss',
+        outcomes: [
+          '🏀 軟球空心入籃！全場拍手歡呼，獲得「投球小健將」貼紙！',
+          '🎈 輪流排隊投球最有禮貌，無論入唔入都笑哈哈！獲得「快樂運動員」印章！'
+        ]
+      },
+      {
+        id: 'booth-treasure',
+        name: '💎 冒險尋寶大搜查',
+        zone: '雙重分類・觀察推理',
+        cost: 20,
+        emoji: '🗝️',
+        cardBg: 'bg-candy-lavendersoft/80 border-candy-lavender',
+        desc: '按線索卡同時找出「指定顏色＋形狀」寶藏卡，解鎖終極冒險小獎賞！',
+        gameType: 'treasure',
+        outcomes: [
+          '💎 眼利搵齊所有雙重條件寶藏卡！解鎖「尋寶大偵探」閃亮獎章！',
+          '🗝️ 成功破解尋寶線索，推理能力超班！獲得「冒險樂園小博士」獎章！'
+        ]
+      }
+    ];
+
+    function addDemoBonusCoins(amount = 20) {
+      earnCoins(amount, '8月大遊戲日體驗金幣');
+      showToast(`🪙 已加入 +${amount} 體驗金幣！快啲揀個攤位玩下啦！`, 'success');
+    }
+
+    function redeemCarnivalBooth(boothId) {
+      const booth = carnivalBoothsData.find(b => b.id === boothId);
+      if (!booth) return;
+
+      if (coinBalance < booth.cost) {
+        showToast(`🪙 金幣未夠呀！呢個攤位需要 ${booth.cost} 金幣（欠 ${booth.cost - coinBalance} 枚），去打卡賺金幣先！`, 'warning');
+        return;
+      }
+
+      coinBalance -= booth.cost;
+      const dateStr = new Date().toLocaleDateString('zh-HK', { month: 'short', day: 'numeric' });
+      coinLedger.unshift({
+        type: 'spend',
+        amount: booth.cost,
+        label: `8月大遊戲日：${booth.name}`,
+        date: dateStr
+      });
+      if (coinLedger.length > 30) coinLedger = coinLedger.slice(0, 30);
+
+      const existingPass = carnivalPasses.find(p => p.id === booth.id);
+      if (existingPass) {
+        existingPass.plays += 1;
+        existingPass.lastDate = dateStr;
+      } else {
+        carnivalPasses.unshift({
+          id: booth.id,
+          name: booth.name,
+          emoji: booth.emoji,
+          plays: 1,
+          lastDate: dateStr
+        });
+      }
+
+      const outcomeText = booth.outcomes[Math.floor(Math.random() * booth.outcomes.length)];
+      saveCoinsState();
+      renderCarnival(booth, outcomeText);
+      openCarnivalArena(booth);
+      showToast(`🎡 兌換成功！已花費 ${booth.cost} 金幣進入「${booth.name}」暢玩！`, 'success');
+    }
+
+    // =====================================================================
+    // 6.5 REAL PLAYABLE MINI-GAMES INSIDE AUGUST CARNIVAL ARENA
+    // =====================================================================
+    let carnivalArenaTimer = null;
+    let activeArenaBooth = null;
+
+    function clearCarnivalArenaTimer() {
+      if (carnivalArenaTimer) {
+        clearInterval(carnivalArenaTimer);
+        carnivalArenaTimer = null;
+      }
+    }
+
+    function closeCarnivalArena() {
+      clearCarnivalArenaTimer();
+      activeArenaBooth = null;
+      const arena = document.getElementById('carnival-play-arena');
+      if (arena) {
+        arena.classList.add('hidden');
+        arena.style.display = 'none';
+      }
+    }
+
+    function openCarnivalArena(booth) {
+      clearCarnivalArenaTimer();
+      activeArenaBooth = booth;
+      const arena = document.getElementById('carnival-play-arena');
+      const body = document.getElementById('arena-game-body');
+      if (!arena || !body) return;
+
+      document.getElementById('arena-booth-emoji').textContent = booth.emoji;
+      document.getElementById('arena-booth-title').textContent = booth.name;
+      arena.classList.remove('hidden');
+      arena.style.display = 'block';
+      arena.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      if (booth.gameType === 'ring') {
+        initRingTossGame(body);
+      } else if (booth.gameType === 'fish') {
+        initMagicFishingGame(body);
+      } else if (booth.gameType === 'spin') {
+        initLuckySpinWheelGame(body);
+      } else if (booth.gameType === 'toss') {
+        initHappyHoopGame(body);
+      } else if (booth.gameType === 'bridge') {
+        initBalanceBridgeGame(body);
+      } else {
+        initTreasureHuntGame(body);
+      }
+    }
+
+    function rewardBoothBonusCoins(coins, summaryText) {
+      clearCarnivalArenaTimer();
+      if (coins > 0) {
+        earnCoins(coins, `${activeArenaBooth ? activeArenaBooth.name : '冒險攤位'}挑戰獎賞`);
+      }
+      const body = document.getElementById('arena-game-body');
+      if (body) {
+        body.innerHTML = `
+          <div class="p-6 rounded-3xl bg-gradient-to-br from-candy-lemonsoft via-cream-100 to-candy-mintsoft border-2 border-candy-lemon text-center space-y-3 fade-in">
+            <div class="text-4xl stamp-pop">🏆</div>
+            <h4 class="text-xl font-bold text-cocoa-900">攤位挑戰完成！</h4>
+            <p class="text-sm text-cocoa-800 max-w-lg mx-auto leading-relaxed">${summaryText}</p>
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-candy-lemon font-bold text-sm text-warmorange-600 shadow-2xs">
+              <span>🪙</span>
+              <span>額外贏得 +${coins} 金幣（現有 ${coinBalance} 枚）</span>
+            </div>
+            <div class="pt-2 flex flex-wrap justify-center gap-3">
+              ${activeArenaBooth && coinBalance >= activeArenaBooth.cost ? `
+                <button type="button" onclick="redeemCarnivalBooth('${activeArenaBooth.id}')" class="cute-btn px-4 py-2.5 rounded-2xl bg-warmorange-500 hover:bg-warmorange-600 text-white text-xs sm:text-sm font-bold">
+                  🎟️ 再花 ${activeArenaBooth.cost} 金幣玩一次
+                </button>
+              ` : ''}
+              <button type="button" onclick="closeCarnivalArena()" class="cute-btn px-5 py-2.5 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-bold">
+                揀其他攤位玩
+              </button>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // 1. 彩虹套圈圈 (Rainbow Ring Toss)
+    function initRingTossGame(container) {
+      let throwsLeft = 5;
+      let ringsScored = 0;
+      let aimPos = 15; // 0 to 100%
+      let dir = 1;
+
+      const pegs = [
+        { id: 0, label: '紅柱', color: '#FF6B6B', min: 10, max: 32 },
+        { id: 1, label: '黃柱', color: '#F59E0B', min: 39, max: 61 },
+        { id: 2, label: '藍柱', color: '#3B9AE1', min: 68, max: 90 }
+      ];
+
+      container.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3.5 rounded-2xl bg-candy-pinksoft/60 border border-candy-pink/40 text-xs sm:text-sm font-bold text-cocoa-900">
+            <span>剩餘圈圈：<strong id="ring-throws-left" class="text-warmorange-600 text-base">${throwsLeft}</strong> 個</span>
+            <span>已套中：<strong id="ring-scored-count" class="text-sage-700 text-base">${ringsScored}</strong> 支柱</span>
+            <span id="ring-status-msg" class="text-lagoon-700">瞄準移動套圈，按「擲出彩虹圈」或點選柱位！</span>
+          </div>
+
+          <!-- Moving Ring Track & Pegs -->
+          <div class="p-5 rounded-3xl bg-cream-50 border-2 border-cream-200 space-y-5">
+            <div class="relative h-12 rounded-2xl bg-white border border-cream-200 overflow-hidden flex items-center px-2">
+              <div id="ring-mover" class="w-10 h-10 rounded-full border-4 border-candy-pink bg-candy-lemonsoft/70 flex items-center justify-center text-sm font-bold text-cocoa-900 shadow-xs transition-none" style="position:absolute; left:15%;">
+                ⭕
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3">
+              ${pegs.map(p => `
+                <button type="button" onclick="throwRingAtPeg(${p.id})" class="cute-btn p-4 rounded-2xl bg-white hover:bg-cream-100 border-2 border-cream-200 flex flex-col items-center gap-2 shadow-2xs">
+                  <div class="w-5 h-12 rounded-full" style="background:${p.color};"></div>
+                  <span class="text-xs sm:text-sm font-bold text-cocoa-900">${p.label}</span>
+                  <span id="ring-peg-badge-${p.id}" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-cream-100 text-cocoa-700">未套中</span>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <button type="button" onclick="throwRingAtPeg(null)" class="cute-btn px-6 py-3 rounded-2xl bg-candy-pink hover:bg-warmorange-500 text-white font-bold text-sm shadow-xs">
+              ⭕ 擲出彩虹圈！
+            </button>
+            <span class="text-xs text-cocoa-600">提示：套中越多支柱，額外金幣獎賞越豐富！</span>
+          </div>
+        </div>
+      `;
+
+      carnivalArenaTimer = setInterval(() => {
+        aimPos += dir * 2.4;
+        if (aimPos >= 86) { aimPos = 86; dir = -1; }
+        if (aimPos <= 4) { aimPos = 4; dir = 1; }
+        const mover = document.getElementById('ring-mover');
+        if (mover) mover.style.left = `${aimPos}%`;
+      }, 25);
+
+      window.throwRingAtPeg = (pegIdx) => {
+        if (throwsLeft <= 0) return;
+        throwsLeft--;
+
+        let hit = false;
+        let hitPeg = null;
+        if (typeof pegIdx === 'number' && pegs[pegIdx]) {
+          hitPeg = pegs[pegIdx];
+          hit = aimPos >= (hitPeg.min - 8) && aimPos <= (hitPeg.max + 8);
+        } else {
+          hitPeg = pegs.find(p => aimPos >= p.min && aimPos <= p.max) || null;
+          hit = Boolean(hitPeg);
+        }
+
+        const statusEl = document.getElementById('ring-status-msg');
+        if (hit && hitPeg) {
+          ringsScored++;
+          const badge = document.getElementById(`ring-peg-badge-${hitPeg.id}`);
+          if (badge) {
+            badge.textContent = '✓ 已套中！';
+            badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-sage-100 text-sage-700';
+          }
+          if (statusEl) statusEl.textContent = `🎉 嘩！套中咗「${hitPeg.label}」！`;
+          showToast(`⭕ 套中「${hitPeg.label}」啦！`, 'success');
+        } else if (statusEl) {
+          statusEl.textContent = '💨 差少少擦過柱邊，再瞄準一次！';
+        }
+
+        document.getElementById('ring-throws-left').textContent = throwsLeft;
+        document.getElementById('ring-scored-count').textContent = ringsScored;
+
+        if (throwsLeft <= 0) {
+          const bonus = ringsScored >= 3 ? 15 : ringsScored >= 1 ? 10 : 5;
+          rewardBoothBonusCoins(bonus, `彩虹套圈圈 5 投共套中 ${ringsScored} 支柱，表現好投入！`);
+        }
+      };
+    }
+
+    // 2. 魔法釣魚數數樂 (Magic Fishing & Counting)
+    function initMagicFishingGame(container) {
+      const targetCount = Math.floor(Math.random() * 3) + 2; // 2 to 4 fish
+      const colorPool = [
+        { label: '紅魚', emoji: '🐠', key: 'red' },
+        { label: '藍魚', emoji: '🐟', key: 'blue' },
+        { label: '金魚', emoji: '🐡', key: 'gold' }
+      ];
+      const targetColor = colorPool[Math.floor(Math.random() * colorPool.length)];
+      let caughtTarget = 0;
+
+      const pondFish = Array.from({ length: 8 }, (_, i) => {
+        const c = i < targetCount + 1 ? targetColor : colorPool[i % colorPool.length];
+        return {
+          id: `fish-${i}`,
+          emoji: c.emoji,
+          label: c.label,
+          isTarget: c.key === targetColor.key,
+          left: 8 + (i % 4) * 22,
+          top: i < 4 ? 16 : 56,
+          dir: i % 2 === 0 ? 1 : -1,
+          caught: false
+        };
+      });
+
+      container.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3.5 rounded-2xl bg-candy-skysoft/70 border border-candy-sky text-xs sm:text-sm font-bold text-cocoa-900">
+            <span>🎣 任務：釣起 <strong class="text-lagoon-700 text-base">${targetCount}</strong> 條「${targetColor.emoji} ${targetColor.label}」</span>
+            <span>已釣到：<strong id="fish-caught-count" class="text-sage-700 text-base">${caughtTarget}</strong> / ${targetCount}</span>
+          </div>
+
+          <div id="fish-pond-box" class="relative h-56 rounded-3xl bg-gradient-to-b from-candy-skysoft to-lagoon-100 border-2 border-candy-sky overflow-hidden select-none">
+            ${pondFish.map(f => `
+              <button
+                type="button"
+                id="btn-${f.id}"
+                onclick="catchPondFish('${f.id}')"
+                style="left:${f.left}%; top:${f.top}%;"
+                class="absolute w-14 h-14 rounded-2xl bg-white/90 hover:scale-110 border-2 border-white shadow-xs flex flex-col items-center justify-center transition-transform cursor-pointer">
+                <span class="text-2xl">${f.emoji}</span>
+                <span class="text-[10px] font-bold text-cocoa-800">${f.label}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <p id="fish-feedback-line" class="text-xs sm:text-sm font-bold text-cocoa-700">點選游動緊嘅小魚釣上嚟，記得數啱數量！</p>
+        </div>
+      `;
+
+      carnivalArenaTimer = setInterval(() => {
+        pondFish.forEach(f => {
+          if (f.caught) return;
+          f.left += f.dir * 1.1;
+          if (f.left >= 78) { f.left = 78; f.dir = -1; }
+          if (f.left <= 4) { f.left = 4; f.dir = 1; }
+          const el = document.getElementById(`btn-${f.id}`);
+          if (el) el.style.left = `${f.left}%`;
+        });
+      }, 45);
+
+      window.catchPondFish = (fishId) => {
+        const f = pondFish.find(x => x.id === fishId);
+        if (!f || f.caught) return;
+        const fb = document.getElementById('fish-feedback-line');
+        if (!f.isTarget) {
+          if (fb) fb.textContent = `呢條係「${f.label}」，再搵搵「${targetColor.label}」睇下？`;
+          return;
+        }
+        f.caught = true;
+        caughtTarget++;
+        const btn = document.getElementById(`btn-${f.id}`);
+        if (btn) {
+          btn.style.opacity = '0.25';
+          btn.disabled = true;
+        }
+        document.getElementById('fish-caught-count').textContent = caughtTarget;
+        if (fb) fb.textContent = `🐟 釣到第 ${caughtTarget} 條「${targetColor.label}」啦！`;
+
+        if (caughtTarget >= targetCount) {
+          rewardBoothBonusCoins(12, `成功釣齊 ${targetCount} 條「${targetColor.label}」，數數與手眼協調好叻！`);
+        }
+      };
+    }
+
+    // 3. 幸運指令大轉盤 (Lucky Command Spin Wheel)
+    function initLuckySpinWheelGame(container) {
+      const wheelTasks = [
+        { label: '拍手 3 下＋轉圈', cmd: '先拍手 3 下，然後原地轉一個圈！' },
+        { label: '晴天笑一笑', cmd: '擺出「晴天開心」笑臉，並講出「我今日好開心！」' },
+        { label: '摸鼻＋跳兩下', cmd: '先摸一摸自己個鼻，然後雙腳一齊跳兩下！' },
+        { label: '抱抱神隊友', cmd: '同爸爸媽媽或導師講一句讚賞說話，再俾個大大擁抱！' },
+        { label: '扮小貓喵喵叫', cmd: '模仿小貓伸懶腰，再講「喵～我準備好玩遊戲喇！」' },
+        { label: '指紅物＋拍手', cmd: '先指一指身邊嘅紅色物件，然後拍手兩下！' }
+      ];
+      let angle = 0;
+      let spinning = false;
+      let currentTask = null;
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <div class="flex flex-col items-center justify-center space-y-4">
+            <div class="text-xl font-bold text-warmorange-600">🔻</div>
+            <div
+              id="spin-wheel-disc"
+              class="w-48 h-48 sm:w-56 sm:h-56 rounded-full border-8 border-candy-lemon shadow-md flex items-center justify-center text-center p-5 transition-transform duration-1000 ease-out"
+              style="background: conic-gradient(#FF85A1 0deg 60deg, #6EC6FF 60deg 120deg, #FFD166 120deg 180deg, #4ECDC4 180deg 240deg, #FF9E6D 240deg 300deg, #B8A9FF 300deg 360deg);">
+              <div class="w-28 h-28 rounded-full bg-white/95 flex items-center justify-center p-2 shadow-inner">
+                <span id="spin-wheel-center-text" class="text-xs sm:text-sm font-bold text-cocoa-900">按下面按鈕轉動大轉盤！</span>
+              </div>
+            </div>
+            <button type="button" id="btn-spin-wheel" onclick="triggerSpinWheel()" class="cute-btn px-6 py-3 rounded-2xl bg-warmorange-500 hover:bg-warmorange-600 text-white font-bold text-sm shadow-xs">
+              🎡 轉動幸運大轉盤
+            </button>
+          </div>
+
+          <div class="p-5 rounded-3xl bg-candy-lemonsoft/70 border-2 border-candy-lemon space-y-4">
+            <div class="text-xs font-bold text-warmorange-600">📋 抽中任務卡：</div>
+            <div id="spin-task-title" class="text-lg font-bold text-cocoa-900">等待轉盤停下…</div>
+            <p id="spin-task-desc" class="text-sm text-cocoa-800 leading-relaxed">小朋友轉出任務後，一齊做動作或講句子，完成後按「完成任務領金幣」即可！</p>
+            <button type="button" id="btn-claim-spin-task" onclick="claimSpinTask()" disabled class="cute-btn w-full py-2.5 rounded-2xl bg-sage-600 disabled:bg-cream-200 disabled:text-cocoa-600 text-white font-bold text-sm">
+              ✅ 完成任務領 +12 金幣
+            </button>
+          </div>
+        </div>
+      `;
+
+      window.triggerSpinWheel = () => {
+        if (spinning) return;
+        spinning = true;
+        const extraDeg = 720 + Math.floor(Math.random() * 360);
+        angle += extraDeg;
+        const disc = document.getElementById('spin-wheel-disc');
+        if (disc) disc.style.transform = `rotate(${angle}deg)`;
+
+        const idx = Math.floor(((angle % 360) / 360) * wheelTasks.length) % wheelTasks.length;
+        currentTask = wheelTasks[idx];
+
+        setTimeout(() => {
+          spinning = false;
+          const centerTxt = document.getElementById('spin-wheel-center-text');
+          const titleEl = document.getElementById('spin-task-title');
+          const descEl = document.getElementById('spin-task-desc');
+          const claimBtn = document.getElementById('btn-claim-spin-task');
+          if (centerTxt) centerTxt.textContent = currentTask.label;
+          if (titleEl) titleEl.textContent = `🎯 ${currentTask.label}`;
+          if (descEl) descEl.textContent = currentTask.cmd;
+          if (claimBtn) claimBtn.disabled = false;
+        }, 1020);
+      };
+
+      window.claimSpinTask = () => {
+        if (!currentTask) return;
+        rewardBoothBonusCoins(12, `順利完成幸運轉盤任務「${currentTask.label}」！`);
+      };
+    }
+
+    // 4. 笑哈哈投球入籃賽 (Happy Hoop Toss)
+    function initHappyHoopGame(container) {
+      let ballsLeft = 5;
+      let goals = 0;
+      let hoopPos = 20;
+      let hoopDir = 1;
+
+      container.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 p-3.5 rounded-2xl bg-candy-peachsoft/70 border border-warmorange-300 text-xs sm:text-sm font-bold text-cocoa-900">
+            <span>剩餘軟球：<strong id="hoop-balls-left" class="text-warmorange-600 text-base">${ballsLeft}</strong> 個</span>
+            <span>已入籃：<strong id="hoop-goals-count" class="text-sage-700 text-base">${goals}</strong> 球</span>
+            <span id="hoop-status-msg" class="text-lagoon-700">睇準笑臉籃框位置，按「投出軟球」！</span>
+          </div>
+
+          <div class="relative h-52 rounded-3xl bg-gradient-to-b from-candy-pinksoft/50 to-cream-100 border-2 border-cream-200 p-4 flex flex-col justify-between overflow-hidden">
+            <div class="relative h-14 w-full">
+              <div id="hoop-target" style="left:${hoopPos}%;" class="absolute top-1 w-24 h-11 rounded-2xl bg-warmorange-500 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1 shadow-sm border-2 border-white">
+                <span>🏀</span>
+                <span>笑臉籃框</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-3">
+              <div class="text-xs font-bold text-cocoa-700">投球準星位置：<span id="hoop-aim-pct" class="text-warmorange-600">50%</span></div>
+              <input id="hoop-aim-slider" type="range" min="5" max="80" value="45" oninput="document.getElementById('hoop-aim-pct').textContent = this.value + '%'" class="w-40 sm:w-56 accent-warmorange-500" />
+              <button type="button" onclick="launchHoopBall()" class="cute-btn px-5 py-2.5 rounded-2xl bg-warmorange-500 hover:bg-warmorange-600 text-white font-bold text-xs sm:text-sm shadow-xs">
+                🏀 投出軟球！
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      carnivalArenaTimer = setInterval(() => {
+        hoopPos += hoopDir * 1.8;
+        if (hoopPos >= 74) { hoopPos = 74; hoopDir = -1; }
+        if (hoopPos <= 4) { hoopPos = 4; hoopDir = 1; }
+        const hoopEl = document.getElementById('hoop-target');
+        if (hoopEl) hoopEl.style.left = `${hoopPos}%`;
+      }, 30);
+
+      window.launchHoopBall = () => {
+        if (ballsLeft <= 0) return;
+        ballsLeft--;
+        const slider = document.getElementById('hoop-aim-slider');
+        const aimVal = slider ? Number(slider.value) : 45;
+        const msgEl = document.getElementById('hoop-status-msg');
+
+        const scored = Math.abs(aimVal - hoopPos) <= 18;
+        if (scored) {
+          goals++;
+          if (msgEl) msgEl.textContent = '🎉 入籃喇！笑哈哈籃框為你歡呼！';
+          showToast('🏀 漂亮入籃！', 'success');
+        } else if (msgEl) {
+          msgEl.textContent = '🎈 彈出籃框少少，調整投球準星再投一次！';
+        }
+
+        document.getElementById('hoop-balls-left').textContent = ballsLeft;
+        document.getElementById('hoop-goals-count').textContent = goals;
+
+        if (ballsLeft <= 0) {
+          const bonus = goals >= 2 ? 15 : 10;
+          rewardBoothBonusCoins(bonus, `笑哈哈投球入籃賽共投進 ${goals} 球，輸贏都開開心心！`);
+        }
+      };
+    }
+
+    // 5. 小勇士平衡木闖關 (Balance Bridge)
+    function initBalanceBridgeGame(container) {
+      let step = 0;
+      const totalSteps = 4;
+      container.innerHTML = `
+        <div class="space-y-4 text-center">
+          <p class="text-sm font-bold text-cocoa-900">踩住彩虹踏腳石過橋（共 ${totalSteps} 步），每一步都要穩穩陣陣！</p>
+          <div class="grid grid-cols-4 gap-2.5 p-4 rounded-3xl bg-candy-mintsoft/60 border border-candy-mint">
+            ${[1, 2, 3, 4].map(n => `
+              <div id="bridge-step-${n}" class="p-4 rounded-2xl bg-white border-2 border-cream-200 text-xs sm:text-sm font-bold text-cocoa-800">
+                踏腳石 ${n}
+              </div>
+            `).join('')}
+          </div>
+          <button type="button" onclick="stepBalanceBridge()" class="cute-btn px-6 py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-sm">
+            🦸 向前踏出一步
+          </button>
+        </div>
+      `;
+
+      window.stepBalanceBridge = () => {
+        if (step >= totalSteps) return;
+        step++;
+        const el = document.getElementById(`bridge-step-${step}`);
+        if (el) {
+          el.className = 'p-4 rounded-2xl bg-sage-600 text-white border-2 border-sage-700 text-xs sm:text-sm font-bold stamp-pop';
+          el.textContent = `✓ 第 ${step} 步穩陣！`;
+        }
+        if (step >= totalSteps) {
+          setTimeout(() => rewardBoothBonusCoins(15, '成功走過彩虹平衡木全部踏腳石，化身平衡小勇士！'), 350);
+        }
+      };
+    }
+
+    // 6. 冒險尋寶大搜查 (Treasure Hunt Dual-Attribute)
+    function initTreasureHuntGame(container) {
+      const targetColor = '紅色';
+      const targetShape = '星星';
+      let found = 0;
+      const need = 2;
+
+      const cards = [
+        { id: 'tr-1', label: '紅星星', emoji: '⭐', match: true },
+        { id: 'tr-2', label: '藍圓圈', emoji: '🔵', match: false },
+        { id: 'tr-3', label: '紅星星', emoji: '🌟', match: true },
+        { id: 'tr-4', label: '黃方塊', emoji: '🟨', match: false }
+      ];
+
+      container.innerHTML = `
+        <div class="space-y-4">
+          <div class="p-3.5 rounded-2xl bg-candy-lavendersoft/70 border border-candy-lavender text-xs sm:text-sm font-bold text-cocoa-900 flex justify-between">
+            <span>💎 尋寶線索：搵出「${targetColor}」＋「${targetShape}」</span>
+            <span>已搵到：<strong id="treasure-found-count">${found}</strong> / ${need}</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${cards.map(c => `
+              <button type="button" id="btn-${c.id}" onclick="pickTreasureCard('${c.id}')" class="cute-btn p-4 rounded-2xl bg-white hover:bg-cream-50 border-2 border-cream-200 flex flex-col items-center gap-1.5">
+                <span class="text-3xl">${c.emoji}</span>
+                <span class="text-xs font-bold text-cocoa-900">${c.label}</span>
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      window.pickTreasureCard = (id) => {
+        const c = cards.find(x => x.id === id);
+        if (!c || c.picked) return;
+        if (!c.match) {
+          showToast(`呢張係「${c.label}」，再睇睇線索卡！`, 'warning');
+          return;
+        }
+        c.picked = true;
+        found++;
+        const btn = document.getElementById(`btn-${id}`);
+        if (btn) btn.className = 'p-4 rounded-2xl bg-sage-100 border-2 border-sage-600 flex flex-col items-center gap-1.5';
+        document.getElementById('treasure-found-count').textContent = found;
+        if (found >= need) {
+          rewardBoothBonusCoins(20, '成功搵齊所有雙重線索寶藏卡，解鎖尋寶大偵探！');
+        }
+      };
+    }
+
+    function resetCarnivalPlays() {
+      clearCarnivalArenaTimer();
+      closeCarnivalArena();
+      carnivalPasses = [];
+      coinLedger = coinLedger.filter(item => item.type === 'earn');
+      const latestBox = document.getElementById('carnival-latest-outcome');
+      if (latestBox) latestBox.classList.add('hidden');
+      saveCoinsState();
+      renderCarnival();
+      showToast('已重設 8 月大遊戲日攤位票券紀錄！', 'info');
+    }
+
+    function renderCarnival(justPlayedBooth = null, outcomeText = '') {
+      updateCoinDisplays();
+
+      const latestBox = document.getElementById('carnival-latest-outcome');
+      if (latestBox && justPlayedBooth && outcomeText) {
+        latestBox.classList.remove('hidden');
+        latestBox.innerHTML = `
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-start gap-3">
+              <span class="text-3xl stamp-pop">${justPlayedBooth.emoji}</span>
+              <div>
+                <div class="text-xs font-bold text-sage-700">🎉 最新攤位挑戰結果（花費 ${justPlayedBooth.cost} 金幣）</div>
+                <div class="font-bold text-cocoa-900 text-base mt-0.5">${justPlayedBooth.name}</div>
+                <p class="text-xs sm:text-sm text-cocoa-800 mt-1">${outcomeText}</p>
+              </div>
+            </div>
+            <button type="button" onclick="document.getElementById('carnival-latest-outcome').classList.add('hidden')" class="self-start sm:self-center px-3 py-1.5 rounded-xl bg-cream-100 text-cocoa-700 text-xs font-bold">
+              收起提示
+            </button>
+          </div>
+        `;
+      }
+
+      const grid = document.getElementById('carnival-booths-grid');
+      if (grid) {
+        grid.innerHTML = carnivalBoothsData.map(booth => {
+          const canAfford = coinBalance >= booth.cost;
+          const passObj = carnivalPasses.find(p => p.id === booth.id);
+          const plays = passObj ? passObj.plays : 0;
+
+          return `
+            <div class="cute-card p-5 border-2 ${booth.cardBg} flex flex-col justify-between fade-in">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="px-2.5 py-1 rounded-full bg-white text-cocoa-800 text-xs font-bold shadow-2xs">${booth.zone}</span>
+                  <span class="px-3 py-1 rounded-full bg-candy-lemon text-cocoa-900 text-xs font-bold shadow-2xs">🪙 ${booth.cost} 金幣 / 次</span>
+                </div>
+                <div class="flex items-center gap-3 mb-2">
+                  <span class="text-3xl float-slow">${booth.emoji}</span>
+                  <h4 class="text-base sm:text-lg font-bold text-cocoa-900 leading-snug">${booth.name}</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-cocoa-700 leading-relaxed mb-3">${booth.desc}</p>
+              </div>
+
+              <div class="pt-2 space-y-2">
+                ${plays > 0 ? `<div class="text-xs font-bold text-sage-700">🎟️ 已兌換遊玩 ${plays} 次</div>` : ''}
+                <button type="button" onclick="redeemCarnivalBooth('${booth.id}')" class="cute-btn w-full py-2.5 px-4 rounded-2xl font-bold text-sm flex items-center justify-center gap-2 ${
+                  canAfford
+                    ? 'bg-warmorange-500 hover:bg-warmorange-600 text-white shadow-xs'
+                    : 'bg-white/85 text-cocoa-700 border border-cream-200 hover:bg-white'
+                }">
+                  <span>🎟️</span>
+                  <span>${canAfford ? `花費 ${booth.cost} 金幣遊玩` : `欠 ${booth.cost - coinBalance} 金幣（點擊提示）`}</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const passesList = document.getElementById('carnival-passes-list');
+      if (passesList) {
+        if (carnivalPasses.length === 0) {
+          passesList.innerHTML = `<p class="text-xs text-cocoa-600 bg-cream-50 p-3.5 rounded-2xl border border-cream-200 text-center">尚未兌換 8 月大遊戲日攤位，儲夠金幣就嚟玩啦！</p>`;
+        } else {
+          passesList.innerHTML = carnivalPasses.map(p => `
+            <div class="p-3 rounded-2xl bg-candy-lemonsoft/60 border border-candy-lemon flex items-center justify-between gap-2 text-xs">
+              <div class="font-bold text-cocoa-900">${p.emoji} ${p.name}</div>
+              <span class="px-2.5 py-1 rounded-full bg-white text-warmorange-600 font-bold shrink-0">已玩 ${p.plays} 次</span>
+            </div>
+          `).join('');
+        }
+      }
+
+      const ledgerList = document.getElementById('coin-ledger-list');
+      if (ledgerList) {
+        if (coinLedger.length === 0) {
+          ledgerList.innerHTML = `<p class="text-xs text-cocoa-600 bg-cream-50 p-3.5 rounded-2xl border border-cream-200 text-center">完成打卡後，金幣紀錄會顯示喺度！</p>`;
+        } else {
+          ledgerList.innerHTML = coinLedger.map(item => {
+            const isEarn = item.type === 'earn';
+            return `
+              <div class="p-2.5 rounded-2xl bg-cream-50 border border-cream-200 flex items-center justify-between gap-2 text-xs">
+                <div class="truncate">
+                  <span class="font-bold text-cocoa-900">${item.label}</span>
+                  <span class="text-cocoa-600 ml-1">(${item.date})</span>
+                </div>
+                <span class="font-bold shrink-0 ${isEarn ? 'text-sage-700' : 'text-warmorange-600'}">
+                  ${isEarn ? `+${item.amount}` : `-${item.amount}`} 🪙
+                </span>
+              </div>
+            `;
+          }).join('');
+        }
+      }
+    }
+
+    // =====================================================================
+    // 7. INITIALIZATION
+    // =====================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      bindTabNavigationEvents();
+      switchTab('overview');
+      updateCoinDisplays();
+      renderOverviewTimeline();
+      renderK2MilestonePanel();
+      renderK2GamesGrid();
+      initSeq2Round();
+      initSort2Round();
+      renderEmotionGame();
+      updateTraceDifficultyGuide();
+      bindTraceCanvasEvents();
+      renderTracker();
+      renderCarnival();
+      renderToyKits();
+      renderReservations();
+    });
+  </script>
+</body>
+</html>
